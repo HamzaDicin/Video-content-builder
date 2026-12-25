@@ -1,0 +1,12 @@
+{
+  "slug": "washerwoman-rule",
+  "title": "The Washerwoman's $150,000 Rule",
+  "substyle": "horizon",
+  "scenes": [
+    { "id": "hook", "say": "She washed clothes for {75|seventy-five} years. Then she gave away {$150,000|a hundred and fifty thousand dollars}." },
+    { "id": "who", "say": "Oseola McCarty left school in sixth grade, and was paid mostly in dollar bills and *change*." },
+    { "id": "rule", "say": "Her one rule? Money went into the bank. It never came back *out*. It grew for decades." },
+    { "id": "turn", "say": "At {87|eighty-seven}, she used it to help students in *need*." },
+    { "id": "payoff", "say": "Small money grows up when you leave it alone. So pick one account. Nothing comes out. Who taught *you* to save?" }
+  ]
+}

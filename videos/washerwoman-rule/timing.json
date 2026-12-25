@@ -1,0 +1,725 @@
+{
+  "fps": 30,
+  "audioSeconds": 32.182857,
+  "matched": 1,
+  "durationInFrames": 1033,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 233,
+      "words": [
+        {
+          "text": "She",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 7
+        },
+        {
+          "text": "washed",
+          "spoken": [
+            "washed"
+          ],
+          "em": false,
+          "start": 8,
+          "end": 19
+        },
+        {
+          "text": "clothes",
+          "spoken": [
+            "clothes"
+          ],
+          "em": false,
+          "start": 22,
+          "end": 33
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 36,
+          "end": 40
+        },
+        {
+          "text": "75",
+          "spoken": [
+            "seventy",
+            "five"
+          ],
+          "em": false,
+          "start": 44,
+          "end": 68
+        },
+        {
+          "text": "years.",
+          "spoken": [
+            "years"
+          ],
+          "em": false,
+          "start": 72,
+          "end": 103
+        },
+        {
+          "text": "Then",
+          "spoken": [
+            "then"
+          ],
+          "em": false,
+          "start": 107,
+          "end": 112
+        },
+        {
+          "text": "she",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 121,
+          "end": 126
+        },
+        {
+          "text": "gave",
+          "spoken": [
+            "gave"
+          ],
+          "em": false,
+          "start": 127,
+          "end": 133
+        },
+        {
+          "text": "away",
+          "spoken": [
+            "away"
+          ],
+          "em": false,
+          "start": 136,
+          "end": 140
+        },
+        {
+          "text": "$150,000.",
+          "spoken": [
+            "a",
+            "hundred",
+            "and",
+            "fifty",
+            "thousand",
+            "dollars"
+          ],
+          "em": false,
+          "start": 142,
+          "end": 225
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "start": 233,
+      "end": 418,
+      "words": [
+        {
+          "text": "Oseola",
+          "spoken": [
+            "oseola"
+          ],
+          "em": false,
+          "start": 238,
+          "end": 253
+        },
+        {
+          "text": "McCarty",
+          "spoken": [
+            "mccarty"
+          ],
+          "em": false,
+          "start": 256,
+          "end": 268
+        },
+        {
+          "text": "left",
+          "spoken": [
+            "left"
+          ],
+          "em": false,
+          "start": 273,
+          "end": 275
+        },
+        {
+          "text": "school",
+          "spoken": [
+            "school"
+          ],
+          "em": false,
+          "start": 284,
+          "end": 287
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 291,
+          "end": 294
+        },
+        {
+          "text": "sixth",
+          "spoken": [
+            "sixth"
+          ],
+          "em": false,
+          "start": 298,
+          "end": 305
+        },
+        {
+          "text": "grade,",
+          "spoken": [
+            "grade"
+          ],
+          "em": false,
+          "start": 315,
+          "end": 323
+        },
+        {
+          "text": "and",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 324,
+          "end": 326
+        },
+        {
+          "text": "was",
+          "spoken": [
+            "was"
+          ],
+          "em": false,
+          "start": 331,
+          "end": 334
+        },
+        {
+          "text": "paid",
+          "spoken": [
+            "paid"
+          ],
+          "em": false,
+          "start": 338,
+          "end": 340
+        },
+        {
+          "text": "mostly",
+          "spoken": [
+            "mostly"
+          ],
+          "em": false,
+          "start": 352,
+          "end": 354
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 356,
+          "end": 359
+        },
+        {
+          "text": "dollar",
+          "spoken": [
+            "dollar"
+          ],
+          "em": false,
+          "start": 361,
+          "end": 368
+        },
+        {
+          "text": "bills",
+          "spoken": [
+            "bills"
+          ],
+          "em": false,
+          "start": 371,
+          "end": 382
+        },
+        {
+          "text": "and",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 384,
+          "end": 387
+        },
+        {
+          "text": "change.",
+          "spoken": [
+            "change"
+          ],
+          "em": true,
+          "start": 401,
+          "end": 417
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "start": 418,
+      "end": 633,
+      "words": [
+        {
+          "text": "Her",
+          "spoken": [
+            "her"
+          ],
+          "em": false,
+          "start": 419,
+          "end": 422
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 426,
+          "end": 429
+        },
+        {
+          "text": "rule?",
+          "spoken": [
+            "rule"
+          ],
+          "em": false,
+          "start": 438,
+          "end": 454
+        },
+        {
+          "text": "Money",
+          "spoken": [
+            "money"
+          ],
+          "em": false,
+          "start": 461,
+          "end": 464
+        },
+        {
+          "text": "went",
+          "spoken": [
+            "went"
+          ],
+          "em": false,
+          "start": 471,
+          "end": 473
+        },
+        {
+          "text": "into",
+          "spoken": [
+            "into"
+          ],
+          "em": false,
+          "start": 480,
+          "end": 482
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 485,
+          "end": 487
+        },
+        {
+          "text": "bank.",
+          "spoken": [
+            "bank"
+          ],
+          "em": false,
+          "start": 496,
+          "end": 510
+        },
+        {
+          "text": "It",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 513,
+          "end": 520
+        },
+        {
+          "text": "never",
+          "spoken": [
+            "never"
+          ],
+          "em": false,
+          "start": 527,
+          "end": 529
+        },
+        {
+          "text": "came",
+          "spoken": [
+            "came"
+          ],
+          "em": false,
+          "start": 536,
+          "end": 538
+        },
+        {
+          "text": "back",
+          "spoken": [
+            "back"
+          ],
+          "em": false,
+          "start": 543,
+          "end": 545
+        },
+        {
+          "text": "out.",
+          "spoken": [
+            "out"
+          ],
+          "em": true,
+          "start": 552,
+          "end": 569
+        },
+        {
+          "text": "It",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 573,
+          "end": 576
+        },
+        {
+          "text": "grew",
+          "spoken": [
+            "grew"
+          ],
+          "em": false,
+          "start": 578,
+          "end": 587
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 594,
+          "end": 596
+        },
+        {
+          "text": "decades.",
+          "spoken": [
+            "decades"
+          ],
+          "em": false,
+          "start": 604,
+          "end": 631
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "start": 633,
+      "end": 752,
+      "words": [
+        {
+          "text": "At",
+          "spoken": [
+            "at"
+          ],
+          "em": false,
+          "start": 634,
+          "end": 636
+        },
+        {
+          "text": "87,",
+          "spoken": [
+            "eighty",
+            "seven"
+          ],
+          "em": false,
+          "start": 641,
+          "end": 664
+        },
+        {
+          "text": "she",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 669,
+          "end": 671
+        },
+        {
+          "text": "used",
+          "spoken": [
+            "used"
+          ],
+          "em": false,
+          "start": 676,
+          "end": 678
+        },
+        {
+          "text": "it",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 680,
+          "end": 683
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 685,
+          "end": 687
+        },
+        {
+          "text": "help",
+          "spoken": [
+            "help"
+          ],
+          "em": false,
+          "start": 690,
+          "end": 692
+        },
+        {
+          "text": "students",
+          "spoken": [
+            "students"
+          ],
+          "em": false,
+          "start": 706,
+          "end": 708
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 711,
+          "end": 713
+        },
+        {
+          "text": "need.",
+          "spoken": [
+            "need"
+          ],
+          "em": true,
+          "start": 722,
+          "end": 750
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 752,
+      "end": 1033,
+      "words": [
+        {
+          "text": "Small",
+          "spoken": [
+            "small"
+          ],
+          "em": false,
+          "start": 753,
+          "end": 760
+        },
+        {
+          "text": "money",
+          "spoken": [
+            "money"
+          ],
+          "em": false,
+          "start": 762,
+          "end": 767
+        },
+        {
+          "text": "grows",
+          "spoken": [
+            "grows"
+          ],
+          "em": false,
+          "start": 771,
+          "end": 778
+        },
+        {
+          "text": "up",
+          "spoken": [
+            "up"
+          ],
+          "em": false,
+          "start": 781,
+          "end": 783
+        },
+        {
+          "text": "when",
+          "spoken": [
+            "when"
+          ],
+          "em": false,
+          "start": 785,
+          "end": 788
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 790,
+          "end": 792
+        },
+        {
+          "text": "leave",
+          "spoken": [
+            "leave"
+          ],
+          "em": false,
+          "start": 795,
+          "end": 797
+        },
+        {
+          "text": "it",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 804,
+          "end": 811
+        },
+        {
+          "text": "alone.",
+          "spoken": [
+            "alone"
+          ],
+          "em": false,
+          "start": 825,
+          "end": 832
+        },
+        {
+          "text": "So",
+          "spoken": [
+            "so"
+          ],
+          "em": false,
+          "start": 834,
+          "end": 839
+        },
+        {
+          "text": "pick",
+          "spoken": [
+            "pick"
+          ],
+          "em": false,
+          "start": 841,
+          "end": 846
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 853,
+          "end": 860
+        },
+        {
+          "text": "account.",
+          "spoken": [
+            "account"
+          ],
+          "em": false,
+          "start": 868,
+          "end": 888
+        },
+        {
+          "text": "Nothing",
+          "spoken": [
+            "nothing"
+          ],
+          "em": false,
+          "start": 890,
+          "end": 897
+        },
+        {
+          "text": "comes",
+          "spoken": [
+            "comes"
+          ],
+          "em": false,
+          "start": 899,
+          "end": 906
+        },
+        {
+          "text": "out.",
+          "spoken": [
+            "out"
+          ],
+          "em": false,
+          "start": 915,
+          "end": 927
+        },
+        {
+          "text": "Who",
+          "spoken": [
+            "who"
+          ],
+          "em": false,
+          "start": 930,
+          "end": 932
+        },
+        {
+          "text": "taught",
+          "spoken": [
+            "taught"
+          ],
+          "em": false,
+          "start": 934,
+          "end": 939
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": true,
+          "start": 941,
+          "end": 944
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 951,
+          "end": 958
+        },
+        {
+          "text": "save?",
+          "spoken": [
+            "save"
+          ],
+          "em": false,
+          "start": 965,
+          "end": 967
+        }
+      ]
+    }
+  ]
+}

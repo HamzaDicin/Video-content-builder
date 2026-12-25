@@ -67,7 +67,10 @@ export const CountUp: FC<{ from?: number; to: number; start: number; frames?: nu
     const v = from + (to - from) * useProgress()(start, frames);
     return (
       <div style={{ fontFamily: FONT.mono, fontWeight: 700, fontSize: size, letterSpacing: '-0.05em', lineHeight: 1, whiteSpace: 'nowrap', color: color ?? theme.fg, ...style }}>
-        {prefix}{v.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}{suffix}
+        {prefix}{v.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals }).split(',').map((part, i) => (
+          // The mono comma fills a whole cell; tuck it in so the figure reads as one number.
+          <span key={i}>{i ? <span style={{ margin: '0 -0.15em' }}>,</span> : null}{part}</span>
+        ))}{suffix}
       </div>
     );
   };

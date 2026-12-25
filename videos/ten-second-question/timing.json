@@ -1,0 +1,681 @@
+{
+  "fps": 30,
+  "audioSeconds": 31.89551,
+  "matched": 1,
+  "durationInFrames": 1024,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 122,
+      "words": [
+        {
+          "text": "This",
+          "spoken": [
+            "this"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 7
+        },
+        {
+          "text": "10-second",
+          "spoken": [
+            "ten",
+            "second"
+          ],
+          "em": false,
+          "start": 9,
+          "end": 25
+        },
+        {
+          "text": "question",
+          "spoken": [
+            "question"
+          ],
+          "em": false,
+          "start": 28,
+          "end": 42
+        },
+        {
+          "text": "could",
+          "spoken": [
+            "could"
+          ],
+          "em": false,
+          "start": 44,
+          "end": 48
+        },
+        {
+          "text": "be",
+          "spoken": [
+            "be"
+          ],
+          "em": false,
+          "start": 50,
+          "end": 51
+        },
+        {
+          "text": "worth",
+          "spoken": [
+            "worth"
+          ],
+          "em": false,
+          "start": 53,
+          "end": 60
+        },
+        {
+          "text": "$50,000.",
+          "spoken": [
+            "fifty",
+            "thousand",
+            "dollars"
+          ],
+          "em": false,
+          "start": 65,
+          "end": 118
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "start": 122,
+      "end": 309,
+      "words": [
+        {
+          "text": "You're",
+          "spoken": [
+            "youre"
+          ],
+          "em": false,
+          "start": 125,
+          "end": 129
+        },
+        {
+          "text": "offered",
+          "spoken": [
+            "offered"
+          ],
+          "em": false,
+          "start": 132,
+          "end": 143
+        },
+        {
+          "text": "$60,000.",
+          "spoken": [
+            "sixty",
+            "thousand"
+          ],
+          "em": false,
+          "start": 145,
+          "end": 178
+        },
+        {
+          "text": "Don't",
+          "spoken": [
+            "dont"
+          ],
+          "em": false,
+          "start": 185,
+          "end": 189
+        },
+        {
+          "text": "say",
+          "spoken": [
+            "say"
+          ],
+          "em": false,
+          "start": 192,
+          "end": 196
+        },
+        {
+          "text": "yes",
+          "spoken": [
+            "yes"
+          ],
+          "em": false,
+          "start": 198,
+          "end": 205
+        },
+        {
+          "text": "yet.",
+          "spoken": [
+            "yet"
+          ],
+          "em": false,
+          "start": 210,
+          "end": 222
+        },
+        {
+          "text": "Ask:",
+          "spoken": [
+            "ask"
+          ],
+          "em": false,
+          "start": 228,
+          "end": 242
+        },
+        {
+          "text": "Is",
+          "spoken": [
+            "is"
+          ],
+          "em": false,
+          "start": 254,
+          "end": 256
+        },
+        {
+          "text": "there",
+          "spoken": [
+            "there"
+          ],
+          "em": false,
+          "start": 258,
+          "end": 261
+        },
+        {
+          "text": "room",
+          "spoken": [
+            "room"
+          ],
+          "em": false,
+          "start": 263,
+          "end": 268
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 270,
+          "end": 272
+        },
+        {
+          "text": "$65,000?",
+          "spoken": [
+            "sixty",
+            "five"
+          ],
+          "em": false,
+          "start": 275,
+          "end": 300
+        }
+      ]
+    },
+    {
+      "id": "sum",
+      "start": 309,
+      "end": 524,
+      "words": [
+        {
+          "text": "If",
+          "spoken": [
+            "if"
+          ],
+          "em": false,
+          "start": 314,
+          "end": 316
+        },
+        {
+          "text": "they",
+          "spoken": [
+            "they"
+          ],
+          "em": false,
+          "start": 318,
+          "end": 321
+        },
+        {
+          "text": "say",
+          "spoken": [
+            "say"
+          ],
+          "em": false,
+          "start": 323,
+          "end": 328
+        },
+        {
+          "text": "yes,",
+          "spoken": [
+            "yes"
+          ],
+          "em": false,
+          "start": 330,
+          "end": 348
+        },
+        {
+          "text": "that's",
+          "spoken": [
+            "thats"
+          ],
+          "em": false,
+          "start": 351,
+          "end": 358
+        },
+        {
+          "text": "$5,000",
+          "spoken": [
+            "five",
+            "thousand"
+          ],
+          "em": false,
+          "start": 360,
+          "end": 381
+        },
+        {
+          "text": "more",
+          "spoken": [
+            "more"
+          ],
+          "em": false,
+          "start": 383,
+          "end": 388
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 390,
+          "end": 392
+        },
+        {
+          "text": "year.",
+          "spoken": [
+            "year"
+          ],
+          "em": false,
+          "start": 397,
+          "end": 413
+        },
+        {
+          "text": "$50,000",
+          "spoken": [
+            "fifty",
+            "thousand"
+          ],
+          "em": false,
+          "start": 420,
+          "end": 441
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 443,
+          "end": 448
+        },
+        {
+          "text": "10,",
+          "spoken": [
+            "ten"
+          ],
+          "em": false,
+          "start": 450,
+          "end": 466
+        },
+        {
+          "text": "before",
+          "spoken": [
+            "before"
+          ],
+          "em": false,
+          "start": 471,
+          "end": 475
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 477,
+          "end": 478
+        },
+        {
+          "text": "single",
+          "spoken": [
+            "single"
+          ],
+          "em": false,
+          "start": 485,
+          "end": 494
+        },
+        {
+          "text": "raise.",
+          "spoken": [
+            "raise"
+          ],
+          "em": false,
+          "start": 496,
+          "end": 519
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "start": 524,
+      "end": 798,
+      "words": [
+        {
+          "text": "Scared",
+          "spoken": [
+            "scared"
+          ],
+          "em": false,
+          "start": 528,
+          "end": 538
+        },
+        {
+          "text": "they'll",
+          "spoken": [
+            "theyll"
+          ],
+          "em": false,
+          "start": 539,
+          "end": 542
+        },
+        {
+          "text": "pull",
+          "spoken": [
+            "pull"
+          ],
+          "em": false,
+          "start": 545,
+          "end": 547
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 549,
+          "end": 552
+        },
+        {
+          "text": "offer?",
+          "spoken": [
+            "offer"
+          ],
+          "em": false,
+          "start": 554,
+          "end": 571
+        },
+        {
+          "text": "In",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 579,
+          "end": 584
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 586,
+          "end": 588
+        },
+        {
+          "text": "survey,",
+          "spoken": [
+            "survey"
+          ],
+          "em": false,
+          "start": 591,
+          "end": 612
+        },
+        {
+          "text": "hiring",
+          "spoken": [
+            "hiring"
+          ],
+          "em": false,
+          "start": 613,
+          "end": 623
+        },
+        {
+          "text": "managers",
+          "spoken": [
+            "managers"
+          ],
+          "em": false,
+          "start": 625,
+          "end": 637
+        },
+        {
+          "text": "had",
+          "spoken": [
+            "had"
+          ],
+          "em": false,
+          "start": 639,
+          "end": 642
+        },
+        {
+          "text": "made",
+          "spoken": [
+            "made"
+          ],
+          "em": false,
+          "start": 644,
+          "end": 646
+        },
+        {
+          "text": "about",
+          "spoken": [
+            "about"
+          ],
+          "em": false,
+          "start": 648,
+          "end": 658
+        },
+        {
+          "text": "27",
+          "spoken": [
+            "twenty",
+            "seven"
+          ],
+          "em": false,
+          "start": 662,
+          "end": 678
+        },
+        {
+          "text": "offers",
+          "spoken": [
+            "offers"
+          ],
+          "em": false,
+          "start": 685,
+          "end": 692
+        },
+        {
+          "text": "each.",
+          "spoken": [
+            "each"
+          ],
+          "em": false,
+          "start": 695,
+          "end": 715
+        },
+        {
+          "text": "Fewer",
+          "spoken": [
+            "fewer"
+          ],
+          "em": false,
+          "start": 718,
+          "end": 725
+        },
+        {
+          "text": "than",
+          "spoken": [
+            "than"
+          ],
+          "em": false,
+          "start": 728,
+          "end": 732
+        },
+        {
+          "text": "2",
+          "spoken": [
+            "two"
+          ],
+          "em": false,
+          "start": 734,
+          "end": 741
+        },
+        {
+          "text": "were",
+          "spoken": [
+            "were"
+          ],
+          "em": false,
+          "start": 743,
+          "end": 748
+        },
+        {
+          "text": "pulled",
+          "spoken": [
+            "pulled"
+          ],
+          "em": false,
+          "start": 750,
+          "end": 757
+        },
+        {
+          "text": "over",
+          "spoken": [
+            "over"
+          ],
+          "em": false,
+          "start": 759,
+          "end": 762
+        },
+        {
+          "text": "negotiating.",
+          "spoken": [
+            "negotiating"
+          ],
+          "em": false,
+          "start": 764,
+          "end": 787
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 798,
+      "end": 1024,
+      "words": [
+        {
+          "text": "10",
+          "spoken": [
+            "ten"
+          ],
+          "em": false,
+          "start": 803,
+          "end": 812
+        },
+        {
+          "text": "awkward",
+          "spoken": [
+            "awkward"
+          ],
+          "em": false,
+          "start": 817,
+          "end": 826
+        },
+        {
+          "text": "seconds,",
+          "spoken": [
+            "seconds"
+          ],
+          "em": false,
+          "start": 831,
+          "end": 856
+        },
+        {
+          "text": "or",
+          "spoken": [
+            "or"
+          ],
+          "em": false,
+          "start": 861,
+          "end": 865
+        },
+        {
+          "text": "10",
+          "spoken": [
+            "ten"
+          ],
+          "em": false,
+          "start": 875,
+          "end": 882
+        },
+        {
+          "text": "years",
+          "spoken": [
+            "years"
+          ],
+          "em": false,
+          "start": 886,
+          "end": 895
+        },
+        {
+          "text": "of",
+          "spoken": [
+            "of"
+          ],
+          "em": false,
+          "start": 898,
+          "end": 900
+        },
+        {
+          "text": "wondering.",
+          "spoken": [
+            "wondering"
+          ],
+          "em": true,
+          "start": 902,
+          "end": 924
+        },
+        {
+          "text": "Did",
+          "spoken": [
+            "did"
+          ],
+          "em": false,
+          "start": 932,
+          "end": 935
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 937,
+          "end": 939
+        },
+        {
+          "text": "ask?",
+          "spoken": [
+            "ask"
+          ],
+          "em": false,
+          "start": 945,
+          "end": 958
+        }
+      ]
+    }
+  ]
+}

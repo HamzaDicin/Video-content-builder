@@ -26,7 +26,7 @@ Write `videos/<slug>/script.json`:
 
 - In `say`: `{$5|five dollars}` captions the first form and speaks the second. Use it for every number and symbol. `*word*` marks the emotional word for the gold serif, at most one per scene. ElevenLabs tags such as `[pause]` or `[whispering]` direct the voice and are never captioned; use few.
 - Add `"captions": false` to a scene whose own typography already shows the spoken words.
-- **You decide the length.** Aim for 20 to 35 seconds in total, sign-off included: a single punch near 20, a contrast or calculation near 30. 40 seconds is the ceiling, only for a story that needs it. That is about 45 to 80 spoken words in 4 to 6 scenes; `voice.mjs <slug> text` prints the estimate, so trim until it fits before you generate the voice. The brief usually holds more than fits: keep one claim, one example and one payoff, and cut any line the video survives without.
+- **You decide the length.** Aim for 20 to 35 seconds in total, sign-off included: a single punch near 20, a contrast or calculation near 30. 40 seconds is the ceiling, only for a story that needs it. That is about 45 to 80 spoken words in 4 to 6 scenes; `voice.mjs <slug> text` prints the estimate, so trim until it fits before you generate the voice. Real takes run up to 10% longer than the estimate, so aim for 31 seconds or less. The brief usually holds more than fits: keep one claim, one example and one payoff, and cut any line the video survives without.
 - Line one is the hook: it opens a question the viewer needs closed, with no greeting and no "in this video". Turn or raise the stakes about every 5 seconds. Write for the ear: short sentences, concrete nouns, "you". The end pays off the hook, and ideally makes a replay satisfying. Close on the brief's question or call to action; the sign-off card is added for you.
 - Say only what the brief's fact sheet supports, with its assumptions kept ("at a 7% return"). If a number is not in it, verify it and add it there, or leave it out.
 
@@ -68,6 +68,7 @@ The backdrop, captions, climbing thread, grain, transitions, music, cut hits and
 - **Lock it to the voice.** Every key visual lands on the word that names it, through `at()`. Something meaningful changes at least every 2 seconds.
 - **Vary the shot.** Alternate scale, density and composition: a full-frame number, a wide scene, one small thing in empty space. Leave a beat of stillness before the biggest moment.
 - **One thing to look at per moment.** Scene text is a few words that add to the captions, not a copy of them.
+- If the video stays in one place, draw that place once and `export const Setting = () => <Canvas>...</Canvas>`. It sits between the backdrop and the scenes and never re-enters, so the ground does not flash at cuts. Cover any backdrop element that is wrong for the story there, such as mountains on a plain.
 - Animate from the frame only (`useProgress`, `interpolate`, `random(seed)`). CSS transitions, `Math.random()` and `Date` break rendering. Use `theme` colours and `FONT`, never new typefaces or an unrelated palette.
 - Frame 0 is the thumbnail: it must already show a striking, readable picture.
 - Keep content inside `SAFE`. Backgrounds and shapes may bleed off the edges.

@@ -1,0 +1,12 @@
+{
+  "slug": "ten-second-question",
+  "title": "The 10-Second Question That Could Be Worth $50,000",
+  "substyle": "midnight",
+  "scenes": [
+    { "id": "hook", "say": "This {10-second|ten-second} question could be worth {$50,000|fifty thousand dollars}." },
+    { "id": "ask", "say": "You're offered {$60,000|sixty thousand}. Don't say yes yet. Ask: Is there room for {$65,000|sixty-five}?" },
+    { "id": "sum", "say": "If they say yes, that's {$5,000|five thousand} more a year. {$50,000|Fifty thousand} in {10|ten}, before a single raise." },
+    { "id": "fear", "say": "Scared they'll pull the offer? In one survey, hiring managers had made about {27|twenty-seven} offers each. Fewer than {2|two} were pulled over negotiating." },
+    { "id": "payoff", "say": "{10|Ten} awkward seconds, or {10|ten} years of *wondering*. Did you ask?" }
+  ]
+}

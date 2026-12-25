@@ -13,8 +13,8 @@ export const Root = () => (
       if (!data.keys().includes(`./${slug}/timing.json`)) return null;
       const script = data(`./${slug}/script.json`) as Script;
       const timing = data(`./${slug}/timing.json`) as Timing;
-      const scenes = (code(key) as { scenes: Record<string, ComponentType> }).scenes;
-      const Video = ({ guides }: { guides: boolean }) => <HouseVideo {...{ script, timing, scenes, guides }} />;
+      const { scenes, Setting } = code(key) as { scenes: Record<string, ComponentType>; Setting?: ComponentType };
+      const Video = ({ guides }: { guides: boolean }) => <HouseVideo {...{ script, timing, scenes, Setting, guides }} />;
       return (
         <Composition key={slug} id={slug} component={Video} width={1080} height={1920} fps={timing.fps}
           durationInFrames={timing.durationInFrames} defaultProps={{ guides: false }} />

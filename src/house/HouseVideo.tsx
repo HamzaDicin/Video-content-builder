@@ -20,7 +20,7 @@ const Arrive: FC<{ theme: Theme; first: boolean; children: ReactNode }> = ({ the
     page: { opacity: Math.min(1, p * 3), translate: `0 ${(1 - p) * 420}px`, rotate: `${(1 - p) * 1.6}deg` },
     dissolve: { opacity: p },
     punch: { scale: 1.22 - 0.22 * p },
-    rise: { opacity: p, translate: `0 ${(1 - p) * 150}px` },
+    rise: { opacity: Math.min(1, 0.4 + p), translate: `0 ${(1 - p) * 150}px` },
   }[theme.enter];
   return <AbsoluteFill style={style}>{children}</AbsoluteFill>;
 };
@@ -66,7 +66,7 @@ const Guides: FC = () => {
   );
 };
 
-export const HouseVideo: FC<{ script: Script; timing: Timing; scenes: Record<string, ComponentType>; guides: boolean }> = ({ script, timing, scenes, guides }) => {
+export const HouseVideo: FC<{ script: Script; timing: Timing; scenes: Record<string, ComponentType>; Setting?: ComponentType; guides: boolean }> = ({ script, timing, scenes, Setting, guides }) => {
   const frame = useCurrentFrame();
   const theme = THEMES[script.substyle];
   if (!theme) throw new Error(`Unknown substyle "${script.substyle}". Known: ${Object.keys(THEMES).join(', ')}`);
@@ -75,6 +75,8 @@ export const HouseVideo: FC<{ script: Script; timing: Timing; scenes: Record<str
   return (
     <AbsoluteFill style={{ background: theme.bg, color: theme.fg }}>
       <Backdrop />
+      {/* A place this video stays in: it holds still while scenes come and go. */}
+      {Setting ? <Setting /> : null}
       {timing.scenes.map((s, i) => {
         const Scene = scenes[s.id];
         if (!Scene) throw new Error(`Video.tsx exports no scene "${s.id}"`);

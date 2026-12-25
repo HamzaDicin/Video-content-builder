@@ -15,7 +15,9 @@
     "topic": "Asking for $5,000 more on a job offer takes about ten seconds and, if they say yes, adds up to $50,000 over ten years before a single raise",
     "hook": "This ten-second question could be worth fifty thousand dollars.",
     "example": "$60,000 offer, ask for $65,000; hiring managers averaged 26.9 offers made, 1.73 withdrawn over negotiating",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "midnight",
+    "seconds": 34
   },
   {
     "date": "2026-12-25",
@@ -23,6 +25,8 @@
     "topic": "Oseola McCarty washed clothes for about 75 years and still had $150,000 to give away, because she put money in and never took any of it out",
     "hook": "She washed clothes for seventy-five years. Then she gave away $150,000.",
     "example": "Oseola McCarty, Mississippi washerwoman, $150,000 gift to the University of Southern Mississippi in 1995",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "horizon",
+    "seconds": 34
   }
 ]
