@@ -24,8 +24,8 @@ export const Canvas: FC<{ children: ReactNode; style?: CSSProperties }> = ({ chi
   <AbsoluteFill style={style}><svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{ overflow: 'visible' }}>{children}</svg></AbsoluteFill>
 );
 
-/** Slow push-in (or pull-out) that keeps a held shot alive. */
-export const Camera: FC<{ children: ReactNode; from?: number; to?: number; origin?: string }> = ({ children, from = 1, to = 1.06, origin = '50% 40%' }) => {
+/** Slow push-in (or pull-out) that keeps a held shot alive. It pushes edges outward: keep `origin` near any headline at the top. */
+export const Camera: FC<{ children: ReactNode; from?: number; to?: number; origin?: string }> = ({ children, from = 1, to = 1.06, origin = '50% 20%' }) => {
   const { frame, duration } = useScene();
   return <AbsoluteFill style={{ scale: interpolate(frame, [0, duration], [from, to]), transformOrigin: origin }}>{children}</AbsoluteFill>;
 };

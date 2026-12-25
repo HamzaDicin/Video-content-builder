@@ -16,6 +16,10 @@ main(async () => {
       const res = await fetch(`https://www.youtube.com/watch?v=${id}`, { headers: { 'accept-language': 'en' }, signal: AbortSignal.timeout(20000) });
       const html = await res.text();
       const views = Number(pick(html, /"viewCount":"(\d+)"/)), published = pick(html, /"publishDate":"([^"]+)"/);
+      if (/"status":"LOGIN_REQUIRED"/.test(html)) {
+        console.error('YouTube is asking automated readers to sign in. Stopping here; use the numbers already gathered.');
+        break;
+      }
       if (!views || !published) { rows.push({ url, error: `no public stats on the page (HTTP ${res.status})` }); continue; }
       const days = Math.max(1, Math.round((Date.now() - Date.parse(published)) / 864e5));
       rows.push({

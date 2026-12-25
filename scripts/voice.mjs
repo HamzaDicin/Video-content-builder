@@ -2,7 +2,8 @@
 //
 //   node scripts/voice.mjs <slug> text                     print the exact text to send to ElevenLabs
 //   node scripts/voice.mjs <slug> import <audio> <words>   use a take from the ElevenLabs connector
-//                                                          (<audio> is a URL or file, <words> a file)
+//                                                          (<audio> is a URL or file, <words> a file of
+//                                                          "word start end" lines or the connector's words JSON)
 //   node scripts/voice.mjs <slug> generate                 call the API directly (needs ELEVENLABS_API_KEY)
 //   node scripts/voice.mjs <slug> retime                   re-align the saved take after caption-only edits
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
@@ -24,7 +25,7 @@ main(async () => {
   if (mode === 'text') {
     const words = text.replace(/\[[^\]]*\]/g, '').split(/\s+/).filter(Boolean).length;
     console.log(text);
-    console.error(`\nvoice_id ${voiceId} | model ${brand.voice.model} | ${words} words, about ${Math.round(words / 2.5)}s | ${text.length} characters`);
+    console.error(`\nvoice_id ${voiceId} | model ${brand.voice.model} | ${words} words, about ${Math.round(words / 2.5 + 2)}s of video | ${text.length} characters`);
     return;
   }
 
@@ -47,8 +48,8 @@ main(async () => {
     if (!audioArg || !wordsArg) throw new Error('Usage: voice.mjs <slug> import <audio url or file> <words file>');
     heard = parseHeard(readFileSync(wordsArg, 'utf8'));
     if (/^https:/.test(audioArg)) {
-      const res = await fetch(audioArg);
-      if (!res.ok) throw new Error(`Download failed (${res.status}). If the host is blocked, use the fallback_download_url.`);
+      const res = await fetch(audioArg).catch((e) => ({ ok: false, status: e.cause?.message ?? e.message }));
+      if (!res.ok) throw new Error(`Download failed (${res.status}). The host may be blocked: use the fallback_download_url.`);
       writeFileSync(mp3, Buffer.from(await res.arrayBuffer()));
     } else if (path.resolve(audioArg) !== mp3) copyFileSync(audioArg, mp3);
   } else if (mode === 'retime') heard = readJson(heardFile);

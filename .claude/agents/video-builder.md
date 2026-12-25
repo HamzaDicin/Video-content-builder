@@ -40,7 +40,7 @@ Choose by the topic's feeling using the table in `docs/house-style.md`. Check th
 
 `node scripts/voice.mjs <slug> text` prints the exact text, voice and model. Generate **one take**; every generation costs the user credits, so never call it again just to retry a slow or unclear response. Poll its status instead.
 
-- **ElevenLabs connector** (tool names ending in `creative_generate_speech` and `creative_get_flow_run_status`; load them with ToolSearch if they are deferred): generate with that text, `voice_id` and `model_id`, and `generations_count: 1`. Poll until complete. Save the result's `words` to a scratch file as `word start end`, one per line or separated by `|`, copying every word in order. Then `node scripts/voice.mjs <slug> import '<url>' <words file>`, using `fallback_download_url` where `download_url` is blocked.
+- **ElevenLabs connector** (tool names ending in `creative_generate_speech` and `creative_get_flow_run_status`; load them with ToolSearch if they are deferred): generate with that text, `voice_id` and `model_id`, and `generations_count: 1`. Poll every 15 seconds or so until complete; a full script can take a minute. Save the result's `words` to a scratch file, either as the JSON array or as `word start end` separated by `|`, with every word in order. Then `node scripts/voice.mjs <slug> import '<url>' <words file>`, using `fallback_download_url` where `download_url` is blocked.
 - **No connector, but `ELEVENLABS_API_KEY` is set:** `node scripts/voice.mjs <slug> generate`.
 - **Neither:** stop and report that ElevenLabs is not connected. Do not substitute another voice or ship a silent video.
 
@@ -78,7 +78,7 @@ If a drawing or helper would serve future videos, move it into `src/house/` with
 
 1. `node scripts/build.mjs <slug> sheet` writes contact sheets with the platform UI zones in blue. **Open every sheet with Read.** Use `frames 45,130` for full-size stills of busy moments and anything doubtful.
 2. Be a hard critic. Look for text that overflows, collides or is too small on a phone; anything under the blue zones or the captions; low contrast; half-built or empty frames; a drawing that does not read as what it is; two neighbouring scenes composed the same way. Fix and look again until you would stop scrolling for it.
-3. `node scripts/build.mjs <slug> render` writes `out/<slug>.mp4` and fails if size, length, audio or loudness is wrong. It can take minutes, so allow a long timeout or run it in the background. Then pull a few frames from the MP4 with ffmpeg and look at those too.
+3. `node scripts/build.mjs <slug> render` writes `out/<slug>.mp4` and fails if size, length, audio or loudness is wrong. It can take minutes, so allow a long timeout or run it in the background. Then tile frames from the whole MP4 with ffmpeg, about one every 2 seconds, and look at those too.
 4. In `topics/ledger.json`, set this entry's `status` to `"rendered"` and add `"substyle"` and `"seconds"`.
 
 Reply with the MP4 path, length, substyle and why, the voice used, a ready-to-paste caption with 3 to 5 hashtags, and anything that is unfinished or that you could not verify. You cannot hear the audio, so say that it was checked by measurement only.

@@ -30,7 +30,11 @@ main(async () => {
   if (mode === 'sheet' || mode === 'frames') {
     const frames = mode === 'frames'
       ? arg.split(',').map(Number)
-      : [...new Set(timing.scenes.flatMap((s) => [0.2, 0.55, 0.92].map((p) => Math.round(s.start + (s.end - 1 - s.start) * p))))];
+      : [...new Set([0, ...timing.scenes.flatMap((s) => {
+          // Frame 0, then about one frame every 1.5 s, always near the start and the end of a scene.
+          const n = Math.max(3, Math.round((s.end - s.start) / 45));
+          return Array.from({ length: n }, (_, i) => Math.round(s.start + (s.end - 1 - s.start) * (0.12 + (0.83 * i) / (n - 1))));
+        })])];
     if (frames.some((f) => !Number.isInteger(f) || f < 0 || f >= timing.durationInFrames)) throw new Error(`Frames must be 0..${timing.durationInFrames - 1}`);
     const tmp = path.join(work, mode);
     rmSync(tmp, { recursive: true, force: true });
@@ -54,7 +58,8 @@ main(async () => {
   const rough = path.join(work, 'rough.mp4'), final = path.join(ROOT, 'out', `${slug}.mp4`);
   remotion(['render', slug, rough, '--codec=h264', '--crf=22', '--x264-preset=veryfast', '--audio-bitrate=256k', '--concurrency=100%', '--jpeg-quality=92']);
   // Speech is too peaky to reach -14 LUFS by gain alone: compress, then push into a limiter until it lands.
-  const chain = (gain) => `acompressor=threshold=-22dB:ratio=3:attack=5:release=140,volume=${gain.toFixed(2)}dB,alimiter=limit=0.8:level=false:attack=2:release=60`;
+  // Limiting at 192 kHz catches the peaks between samples; the ceiling leaves room for AAC overshoot.
+  const chain = (gain) => `acompressor=threshold=-22dB:ratio=3:attack=5:release=140,volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=0.7:level=false:attack=2:release=60,aresample=48000`;
   let gain = 0;
   for (let i = 0; i < 4; i++) {
     const off = -14 - Number(loudness(rough, chain(gain)).input_i);
@@ -65,13 +70,14 @@ main(async () => {
   rmSync(rough);
 
   const info = probe(final), v = info.streams.find((s) => s.codec_type === 'video'), a = info.streams.find((s) => s.codec_type === 'audio');
-  const secs = Number(info.format.duration), want = timing.durationInFrames / timing.fps, lufs = Number(loudness(final).input_i);
+  const secs = Number(info.format.duration), want = timing.durationInFrames / timing.fps, heard = loudness(final), lufs = Number(heard.input_i), peak = Number(heard.input_tp);
   const problems = [
     (v?.width !== 1080 || v?.height !== 1920) && `size is ${v?.width}x${v?.height}`,
     !a && 'no audio track',
     Math.abs(secs - want) > 0.2 && `length ${secs}s, expected ${want}s`,
     !(Math.abs(lufs + 14) < 1.5) && `loudness ${lufs} LUFS, expected -14`,
+    !(peak <= -0.8) && `true peak ${peak} dBTP, must stay under -0.8`,
   ].filter(Boolean);
   if (problems.length) throw new Error(`Render failed its checks: ${problems.join('; ')}`);
-  console.log(`${final}\n1080x1920, ${secs.toFixed(1)}s, ${v.codec_name}/${a.codec_name}, ${lufs} LUFS, ${(info.format.size / 1e6).toFixed(1)} MB`);
+  console.log(`${final}\n1080x1920, ${secs.toFixed(1)}s, ${v.codec_name}/${a.codec_name}, ${lufs} LUFS, peak ${peak} dBTP, ${(info.format.size / 1e6).toFixed(1)} MB`);
 });

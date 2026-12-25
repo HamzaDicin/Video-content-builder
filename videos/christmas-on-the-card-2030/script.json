@@ -1,0 +1,15 @@
+{
+  "slug": "christmas-on-the-card-2030",
+  "title": "The Smallest Number on Your Bill",
+  "substyle": "ledger",
+  "scenes": [
+    { "id": "hook", "say": "This Christmas could still be on your card in {2030|twenty thirty}." },
+    { "id": "bill", "say": "Say it cost {$1,200|twelve hundred dollars}, at about {22%|twenty-two percent}. The bill asks for just {$40|forty dollars}. That feels *handled*." },
+    { "id": "split", "say": "It isn't. In month one, more than half of that {$40|forty} is interest." },
+    { "id": "road", "say": "Keep paying {$40|forty}, and your last payment is September {2030|twenty thirty}. That's three more Christmases, still paying for *this* one." },
+    { "id": "pull", "say": "And here's the trap. In experiments, people who saw the minimum chose to pay *less*. That tiny number drags you down." },
+    { "id": "cover", "say": "So cover it. Write your own. {$115|A hundred and fifteen} a month, nothing new on the card, and it's *gone* by next Christmas." },
+    { "id": "climb", "say": "Then don't stop. Send that same {$115|hundred and fifteen} to *yourself*. By September {2030|twenty thirty}, you've put away {$3,795|three thousand, seven hundred and ninety-five dollars}." },
+    { "id": "payoff", "say": "The minimum is their number. Pick *yours*. What's your number for January?" }
+  ]
+}

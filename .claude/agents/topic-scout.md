@@ -21,13 +21,13 @@ It must serve the niche on both sides: it moves someone (motivation) and changes
 ## Research
 
 1. **Go wide.** Look for what is moving now, using several kinds of source: short-form videos doing unusual numbers, what people ask and argue about on Reddit and forums, search and news interest, new studies or data releases, and the calendar (paydays, new year, tax season, exam season). Include the current month or year in searches, because old listicles dominate this niche.
-2. **Collect at least eight candidates** as specific claims, each tied to something you found.
+2. **Collect at least eight candidates** as specific claims, each tied to something you found. If a site is blocked or refuses automated reading, do not work around it; use another source and note the gap.
 3. **Take the best three deep.** For each, find:
-   - *Demand:* comparable videos with real numbers. `node scripts/video-stats.mjs <youtube urls>` returns true views, date and views per day; take the URLs from web search. A recent video, or one far above its channel's usual, says more than a large old total.
+   - *Demand:* comparable videos with real numbers. `node scripts/video-stats.mjs <youtube urls>` returns true views, date and views per day; take the URLs from web search. A recent video, or one far above its channel's visible norm, says more than a large old total. Read stats only for your finalists, in one call: YouTube limits automated reading, and when it asks for a sign-in, stop there and work with what you have. TikTok and Instagram rarely show numbers to search; use them only when a page or article states them, and never estimate.
    - *Tension:* the belief it breaks, the fear or hope it touches, and why someone would send it to a friend.
    - *Truth:* the primary source for every number, quote and story. Trace it past the blogs.
    - *Gap:* what the existing videos miss that ours will do.
-4. **Pick one** by scoring all three from 1 to 5 on: stops the scroll in two seconds, emotional charge, worth sharing or saving, timely, evidence of demand, provable, can be *shown* with drawn graphics (a number growing, a contrast, an object, a journey), fresh for this channel. A topic that scores 1 on "provable" is out, whatever its total.
+4. **Pick one** by scoring all three from 1 to 5 on: stops the scroll in two seconds, emotional charge, worth sharing or saving, timely, evidence of demand, provable, can be *shown* with drawn graphics (a number growing, a contrast, an object, a journey), fresh for this channel. A topic that scores 1 on "provable" is out, whatever its total. A core claim you calculated or read at its source can score 5; one seen only in search extracts scores 3 at most. Break ties by "stops the scroll", then "provable".
 
 Virality cannot be guaranteed. State the evidence and let it speak; never write a prediction as a fact.
 
@@ -71,10 +71,10 @@ Choose a short lowercase-with-dashes slug that is not already in `videos/`. Writ
 ## Mood
 <Emotional temperature in a few words, to guide the visual substyle.>
 
-## Runners-up
-<The other two finalists: claim, score, why each lost.>
+## Scores and runners-up
+<Table of all three finalists by criterion. Then why the other two lost, and whether either deserves its own video later.>
 ```
 
-Then append to the array in `topics/ledger.json`: `{"date": "YYYY-MM-DD", "slug": "...", "topic": "...", "hook": "...", "example": "...", "status": "briefed"}`.
+Then append to the array in `topics/ledger.json`: `{"date": "YYYY-MM-DD", "slug": "...", "topic": "...", "hook": "...", "example": "...", "status": "briefed"}`, where `example` is the main worked example or story, so later runs do not reuse it.
 
 Reply with the slug, the topic, the chosen hook, the two or three strongest pieces of evidence with links, and anything you could not verify.

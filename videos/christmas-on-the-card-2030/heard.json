@@ -1,0 +1,727 @@
+[
+  {
+    "text": "This",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "text": "Christmas",
+    "start": 0.32,
+    "end": 0.72
+  },
+  {
+    "text": "could",
+    "start": 0.8,
+    "end": 0.96
+  },
+  {
+    "text": "still",
+    "start": 1.04,
+    "end": 1.28
+  },
+  {
+    "text": "be",
+    "start": 1.36,
+    "end": 1.44
+  },
+  {
+    "text": "on",
+    "start": 1.52,
+    "end": 1.6
+  },
+  {
+    "text": "your",
+    "start": 1.68,
+    "end": 1.84
+  },
+  {
+    "text": "card",
+    "start": 2,
+    "end": 2.16
+  },
+  {
+    "text": "in",
+    "start": 2.24,
+    "end": 2.32
+  },
+  {
+    "text": "twenty",
+    "start": 2.48,
+    "end": 2.64
+  },
+  {
+    "text": "thirty.",
+    "start": 2.72,
+    "end": 3.6
+  },
+  {
+    "text": "Say",
+    "start": 3.68,
+    "end": 3.76
+  },
+  {
+    "text": "it",
+    "start": 3.84,
+    "end": 3.92
+  },
+  {
+    "text": "cost",
+    "start": 4.08,
+    "end": 4.24
+  },
+  {
+    "text": "twelve",
+    "start": 4.32,
+    "end": 4.56
+  },
+  {
+    "text": "hundred",
+    "start": 4.64,
+    "end": 4.88
+  },
+  {
+    "text": "dollars,",
+    "start": 4.96,
+    "end": 5.68
+  },
+  {
+    "text": "at",
+    "start": 5.72,
+    "end": 5.76
+  },
+  {
+    "text": "about",
+    "start": 5.84,
+    "end": 6.16
+  },
+  {
+    "text": "twenty-two",
+    "start": 6.24,
+    "end": 6.64
+  },
+  {
+    "text": "percent.",
+    "start": 6.72,
+    "end": 7.68
+  },
+  {
+    "text": "The",
+    "start": 7.76,
+    "end": 7.84
+  },
+  {
+    "text": "bill",
+    "start": 7.96,
+    "end": 8.08
+  },
+  {
+    "text": "asks",
+    "start": 8.16,
+    "end": 8.48
+  },
+  {
+    "text": "for",
+    "start": 8.56,
+    "end": 8.64
+  },
+  {
+    "text": "just",
+    "start": 8.72,
+    "end": 8.96
+  },
+  {
+    "text": "forty",
+    "start": 9.04,
+    "end": 9.32
+  },
+  {
+    "text": "dollars.",
+    "start": 9.36,
+    "end": 10.32
+  },
+  {
+    "text": "That",
+    "start": 10.4,
+    "end": 10.56
+  },
+  {
+    "text": "feels",
+    "start": 10.64,
+    "end": 10.88
+  },
+  {
+    "text": "handled.",
+    "start": 11.12,
+    "end": 11.92
+  },
+  {
+    "text": "It",
+    "start": 12,
+    "end": 12.08
+  },
+  {
+    "text": "isn't.",
+    "start": 12.16,
+    "end": 13.04
+  },
+  {
+    "text": "In",
+    "start": 13.12,
+    "end": 13.2
+  },
+  {
+    "text": "month",
+    "start": 13.28,
+    "end": 13.44
+  },
+  {
+    "text": "one,",
+    "start": 13.6,
+    "end": 14.08
+  },
+  {
+    "text": "more",
+    "start": 14.16,
+    "end": 14.24
+  },
+  {
+    "text": "than",
+    "start": 14.32,
+    "end": 14.56
+  },
+  {
+    "text": "half",
+    "start": 14.68,
+    "end": 14.8
+  },
+  {
+    "text": "of",
+    "start": 14.88,
+    "end": 14.96
+  },
+  {
+    "text": "that",
+    "start": 15.04,
+    "end": 15.2
+  },
+  {
+    "text": "forty",
+    "start": 15.28,
+    "end": 15.68
+  },
+  {
+    "text": "is",
+    "start": 15.8,
+    "end": 15.92
+  },
+  {
+    "text": "interest.",
+    "start": 16.2,
+    "end": 16.88
+  },
+  {
+    "text": "Keep",
+    "start": 16.96,
+    "end": 17.12
+  },
+  {
+    "text": "paying",
+    "start": 17.2,
+    "end": 17.52
+  },
+  {
+    "text": "forty,",
+    "start": 17.68,
+    "end": 18.187
+  },
+  {
+    "text": "and",
+    "start": 18.213,
+    "end": 18.24
+  },
+  {
+    "text": "your",
+    "start": 18.32,
+    "end": 18.48
+  },
+  {
+    "text": "last",
+    "start": 18.64,
+    "end": 18.8
+  },
+  {
+    "text": "payment",
+    "start": 18.88,
+    "end": 19.2
+  },
+  {
+    "text": "is",
+    "start": 19.28,
+    "end": 19.36
+  },
+  {
+    "text": "September",
+    "start": 19.44,
+    "end": 20
+  },
+  {
+    "text": "twenty",
+    "start": 20.08,
+    "end": 20.4
+  },
+  {
+    "text": "thirty.",
+    "start": 20.48,
+    "end": 21.28
+  },
+  {
+    "text": "That's",
+    "start": 21.36,
+    "end": 21.68
+  },
+  {
+    "text": "three",
+    "start": 21.84,
+    "end": 22
+  },
+  {
+    "text": "more",
+    "start": 22.08,
+    "end": 22.32
+  },
+  {
+    "text": "Christmases,",
+    "start": 22.48,
+    "end": 23.28
+  },
+  {
+    "text": "still",
+    "start": 23.48,
+    "end": 23.68
+  },
+  {
+    "text": "paying",
+    "start": 23.76,
+    "end": 24
+  },
+  {
+    "text": "for",
+    "start": 24.08,
+    "end": 24.16
+  },
+  {
+    "text": "this",
+    "start": 24.28,
+    "end": 24.4
+  },
+  {
+    "text": "one.",
+    "start": 24.52,
+    "end": 25.12
+  },
+  {
+    "text": "And",
+    "start": 25.2,
+    "end": 25.36
+  },
+  {
+    "text": "here's",
+    "start": 25.44,
+    "end": 25.6
+  },
+  {
+    "text": "the",
+    "start": 25.68,
+    "end": 25.76
+  },
+  {
+    "text": "trap.",
+    "start": 25.84,
+    "end": 26.72
+  },
+  {
+    "text": "In",
+    "start": 26.76,
+    "end": 26.8
+  },
+  {
+    "text": "experiments,",
+    "start": 26.88,
+    "end": 27.84
+  },
+  {
+    "text": "people",
+    "start": 27.92,
+    "end": 28.16
+  },
+  {
+    "text": "who",
+    "start": 28.28,
+    "end": 28.4
+  },
+  {
+    "text": "saw",
+    "start": 28.44,
+    "end": 28.64
+  },
+  {
+    "text": "the",
+    "start": 28.68,
+    "end": 28.72
+  },
+  {
+    "text": "minimum",
+    "start": 28.8,
+    "end": 29.36
+  },
+  {
+    "text": "chose",
+    "start": 29.44,
+    "end": 29.68
+  },
+  {
+    "text": "to",
+    "start": 29.76,
+    "end": 29.92
+  },
+  {
+    "text": "pay",
+    "start": 30.08,
+    "end": 30.24
+  },
+  {
+    "text": "less.",
+    "start": 30.44,
+    "end": 31.04
+  },
+  {
+    "text": "That",
+    "start": 31.16,
+    "end": 31.28
+  },
+  {
+    "text": "tiny",
+    "start": 31.36,
+    "end": 31.76
+  },
+  {
+    "text": "number",
+    "start": 31.84,
+    "end": 32.24
+  },
+  {
+    "text": "drags",
+    "start": 32.36,
+    "end": 32.64
+  },
+  {
+    "text": "you",
+    "start": 32.72,
+    "end": 32.88
+  },
+  {
+    "text": "down.",
+    "start": 33.32,
+    "end": 33.84
+  },
+  {
+    "text": "So",
+    "start": 33.92,
+    "end": 34
+  },
+  {
+    "text": "cover",
+    "start": 34.08,
+    "end": 34.32
+  },
+  {
+    "text": "it.",
+    "start": 34.4,
+    "end": 34.8
+  },
+  {
+    "text": "Write",
+    "start": 34.88,
+    "end": 35.04
+  },
+  {
+    "text": "your",
+    "start": 35.12,
+    "end": 35.28
+  },
+  {
+    "text": "own.",
+    "start": 35.4,
+    "end": 36
+  },
+  {
+    "text": "A",
+    "start": 36.04,
+    "end": 36.08
+  },
+  {
+    "text": "hundred",
+    "start": 36.12,
+    "end": 36.32
+  },
+  {
+    "text": "and",
+    "start": 36.4,
+    "end": 36.48
+  },
+  {
+    "text": "fifteen",
+    "start": 36.56,
+    "end": 36.88
+  },
+  {
+    "text": "a",
+    "start": 36.96,
+    "end": 37.04
+  },
+  {
+    "text": "month,",
+    "start": 37.2,
+    "end": 37.6
+  },
+  {
+    "text": "nothing",
+    "start": 37.68,
+    "end": 38
+  },
+  {
+    "text": "new",
+    "start": 38.08,
+    "end": 38.16
+  },
+  {
+    "text": "on",
+    "start": 38.24,
+    "end": 38.32
+  },
+  {
+    "text": "the",
+    "start": 38.36,
+    "end": 38.4
+  },
+  {
+    "text": "card,",
+    "start": 38.48,
+    "end": 39.067
+  },
+  {
+    "text": "and",
+    "start": 39.093,
+    "end": 39.12
+  },
+  {
+    "text": "it's",
+    "start": 39.2,
+    "end": 39.36
+  },
+  {
+    "text": "gone",
+    "start": 39.44,
+    "end": 39.68
+  },
+  {
+    "text": "by",
+    "start": 39.76,
+    "end": 39.92
+  },
+  {
+    "text": "next",
+    "start": 40.04,
+    "end": 40.16
+  },
+  {
+    "text": "Christmas.",
+    "start": 40.24,
+    "end": 41.24
+  },
+  {
+    "text": "Then",
+    "start": 41.28,
+    "end": 41.44
+  },
+  {
+    "text": "don't",
+    "start": 41.52,
+    "end": 41.76
+  },
+  {
+    "text": "stop.",
+    "start": 41.84,
+    "end": 42.64
+  },
+  {
+    "text": "Send",
+    "start": 42.76,
+    "end": 42.88
+  },
+  {
+    "text": "that",
+    "start": 43,
+    "end": 43.12
+  },
+  {
+    "text": "same",
+    "start": 43.2,
+    "end": 43.44
+  },
+  {
+    "text": "hundred",
+    "start": 43.52,
+    "end": 43.76
+  },
+  {
+    "text": "and",
+    "start": 43.84,
+    "end": 43.92
+  },
+  {
+    "text": "fifteen",
+    "start": 43.96,
+    "end": 44.4
+  },
+  {
+    "text": "to",
+    "start": 44.44,
+    "end": 44.48
+  },
+  {
+    "text": "yourself.",
+    "start": 44.56,
+    "end": 45.56
+  },
+  {
+    "text": "By",
+    "start": 45.6,
+    "end": 45.76
+  },
+  {
+    "text": "September",
+    "start": 46,
+    "end": 46.24
+  },
+  {
+    "text": "twenty",
+    "start": 46.32,
+    "end": 46.64
+  },
+  {
+    "text": "thirty,",
+    "start": 46.68,
+    "end": 47.16
+  },
+  {
+    "text": "you've",
+    "start": 47.2,
+    "end": 47.36
+  },
+  {
+    "text": "put",
+    "start": 47.44,
+    "end": 47.52
+  },
+  {
+    "text": "away",
+    "start": 47.72,
+    "end": 47.92
+  },
+  {
+    "text": "three",
+    "start": 48.08,
+    "end": 48.24
+  },
+  {
+    "text": "thousand,",
+    "start": 48.32,
+    "end": 48.84
+  },
+  {
+    "text": "seven",
+    "start": 48.88,
+    "end": 49.12
+  },
+  {
+    "text": "hundred",
+    "start": 49.2,
+    "end": 49.44
+  },
+  {
+    "text": "and",
+    "start": 49.52,
+    "end": 49.6
+  },
+  {
+    "text": "ninety-five",
+    "start": 49.68,
+    "end": 50.24
+  },
+  {
+    "text": "dollars.",
+    "start": 50.32,
+    "end": 51.32
+  },
+  {
+    "text": "The",
+    "start": 51.36,
+    "end": 51.52
+  },
+  {
+    "text": "minimum",
+    "start": 51.76,
+    "end": 52
+  },
+  {
+    "text": "is",
+    "start": 52.08,
+    "end": 52.24
+  },
+  {
+    "text": "their",
+    "start": 52.32,
+    "end": 52.56
+  },
+  {
+    "text": "number.",
+    "start": 52.92,
+    "end": 53.32
+  },
+  {
+    "text": "Pick",
+    "start": 53.36,
+    "end": 53.52
+  },
+  {
+    "text": "yours.",
+    "start": 53.6,
+    "end": 54.52
+  },
+  {
+    "text": "What's",
+    "start": 54.56,
+    "end": 54.72
+  },
+  {
+    "text": "your",
+    "start": 54.8,
+    "end": 54.96
+  },
+  {
+    "text": "number",
+    "start": 55.08,
+    "end": 55.2
+  },
+  {
+    "text": "for",
+    "start": 55.28,
+    "end": 55.36
+  },
+  {
+    "text": "January?",
+    "start": 55.44,
+    "end": 56.24
+  }
+]
