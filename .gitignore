@@ -1,0 +1,7 @@
+node_modules/
+out/
+.env
+*.log
+.DS_Store
+# Regenerated for free from timing.json by scripts/score.mjs
+videos/*/score.mp3
