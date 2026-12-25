@@ -26,7 +26,7 @@ Write `videos/<slug>/script.json`:
 
 - In `say`: `{$5|five dollars}` captions the first form and speaks the second. Use it for every number and symbol. `*word*` marks the emotional word for the gold serif, at most one per scene. ElevenLabs tags such as `[pause]` or `[whispering]` direct the voice and are never captioned; use few.
 - Add `"captions": false` to a scene whose own typography already shows the spoken words.
-- **You decide the length.** The idea sets it: a single punch needs 20 to 30 seconds, a contrast or calculation 30 to 45, a story up to 60 or so. Speech runs near 2.5 words a second. Cut any line the video survives without.
+- **You decide the length.** Aim for 20 to 35 seconds in total, sign-off included: a single punch near 20, a contrast or calculation near 30. 40 seconds is the ceiling, only for a story that needs it. That is about 45 to 80 spoken words in 4 to 6 scenes; `voice.mjs <slug> text` prints the estimate, so trim until it fits before you generate the voice. The brief usually holds more than fits: keep one claim, one example and one payoff, and cut any line the video survives without.
 - Line one is the hook: it opens a question the viewer needs closed, with no greeting and no "in this video". Turn or raise the stakes about every 5 seconds. Write for the ear: short sentences, concrete nouns, "you". The end pays off the hook, and ideally makes a replay satisfying. Close on the brief's question or call to action; the sign-off card is added for you.
 - Say only what the brief's fact sheet supports, with its assumptions kept ("at a 7% return"). If a number is not in it, verify it and add it there, or leave it out.
 

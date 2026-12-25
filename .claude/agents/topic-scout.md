@@ -46,7 +46,7 @@ This is money content, so a wrong number costs the viewer and the channel.
 Choose a short lowercase-with-dashes slug that is not already in `videos/`. Write `videos/<slug>/brief.md`:
 
 ```markdown
-# <Working title>
+# <Title: at most 60 characters, ready to publish>
 
 **Topic:** <the claim, one sentence>
 **Viewer:** <who, and the moment they are in>
@@ -60,7 +60,7 @@ Choose a short lowercase-with-dashes slug that is not already in `videos/`. Writ
 <Three first lines, each at most 12 words, each a different approach. Mark the strongest.>
 
 ## Beats
-<Four to seven beats, hook to payoff. For each: the point, and one idea for what we SEE.>
+<Four to six beats, hook to payoff, for a video of 20 to 35 seconds: one claim, one example, one payoff. For each: the point, and one idea for what we SEE.>
 
 ## Fact sheet
 | Claim, worded so it is true | Source or calculation | Checked |
