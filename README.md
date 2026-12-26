@@ -1,6 +1,6 @@
 # Video content builder
 
-Two Claude Code subagents that research and produce vertical videos (TikTok, Reels, Shorts) on motivational speaking and wealth building.
+Two Claude Code subagents that research and produce vertical videos (TikTok, Reels, Shorts) on motivation.
 
 | Subagent | Does | Produces |
 |---|---|---|

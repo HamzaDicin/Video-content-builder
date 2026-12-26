@@ -21,8 +21,8 @@ These live in `src/house/` and apply automatically.
 | Substyle | World | Use when the topic feels like | Motion |
 |---|---|---|---|
 | `midnight` | Dark room, a spotlight, rising embers | Discipline, solitude, the grind, self-confrontation | Fades out of black, slow push-ins |
-| `ledger` | Account-book paper, ruled lines, ink | Money maths, habits that cost or compound, budgets, comparisons | Pages slide up, lines are ruled and struck through |
-| `marble` | Green-black veined stone, raking light | Stoicism, old money, patience, documented history | Slow dissolves, weighty and still |
+| `ledger` | Account-book paper, ruled lines, ink | Small efforts adding up, streaks, counting days, before and after | Pages slide up, lines are ruled and struck through |
+| `marble` | Green-black veined stone, raking light | Stoicism, patience, documented history | Slow dissolves, weighty and still |
 | `voltage` | Flat vermilion, halftone, hard diagonal | Wake-up calls, contrarian claims, urgency, anger at a system | Hard cuts with a punch-in, fast type |
 | `horizon` | Night turning to dawn over mountains | Comebacks, long-term vision, hope, starting late | Everything rises |
 

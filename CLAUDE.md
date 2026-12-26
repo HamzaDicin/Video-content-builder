@@ -1,6 +1,8 @@
 # Video content builder
 
-Short vertical videos on motivational speaking and wealth building, made by two subagents.
+Short vertical videos on motivation, made by two subagents.
+
+- The channel covers one topic: motivation. The user chose this so the platforms learn who to show it to. No money, career-pay or consumer-advice videos unless the user asks; the first ones in `topics/ledger.json` predate this rule.
 
 - "Make a video" means: run `topic-scout`, then run `video-builder` with the slug it returns, then send the user `out/<slug>.mp4`. Run them in that order; the second reads the first one's brief.
 - Show the user the proposed titles and wait for approval before running `video-builder`. Videos run 20 to 35 seconds, 40 at most.
