@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { align, buildTiming, charsToWords, parseHeard, parseSay, voiceText } from './lib/script.mjs';
+import { align, buildTiming, charsToWords, parseHeard, parseSay, snapToSilences, voiceText } from './lib/script.mjs';
 
 const heard = (s) => s.split(' ').map((text, i) => ({ text, start: i * 0.5, end: i * 0.5 + 0.4 }));
 
@@ -38,4 +38,13 @@ test('character alignment and pasted word lists', () => {
   assert.deepEqual(w.map((x) => x.text), ['Go', 'on.']);
   assert.deepEqual(parseHeard('Go 0 0.4|on. 0.5 0.9')[1], { text: 'on.', start: 0.5, end: 0.9 });
   assert.throws(() => parseHeard('Go zero'));
+});
+
+test('a sentence reported late is pulled back to where the voice resumes', () => {
+  const words = [{ text: 'exist.', start: 0, end: 1.4 }, { text: 'January', start: 1.7, end: 2 }, { text: 'you.', start: 2.1, end: 2.4 }];
+  const [a, b, c] = snapToSilences(words, [{ start: 0.6, end: 1.0 }]);
+  assert.equal(b.start, 1.0);
+  assert.equal(a.end, 0.6);
+  assert.equal(c.start, 2.1);
+  assert.equal(snapToSilences(words, [{ start: 0.1, end: 0.2 }])[1].start, 1.7); // too far away to be the same pause
 });

@@ -1,0 +1,710 @@
+{
+  "fps": 30,
+  "audioSeconds": 31.007347,
+  "matched": 1,
+  "durationInFrames": 997,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 122,
+      "words": [
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 5,
+          "end": 7
+        },
+        {
+          "text": "years",
+          "spoken": [
+            "years"
+          ],
+          "em": false,
+          "start": 10,
+          "end": 19
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 22,
+          "end": 24
+        },
+        {
+          "text": "think",
+          "spoken": [
+            "think"
+          ],
+          "em": false,
+          "start": 28,
+          "end": 31
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 34,
+          "end": 36
+        },
+        {
+          "text": "wasted",
+          "spoken": [
+            "wasted"
+          ],
+          "em": true,
+          "start": 37,
+          "end": 53
+        },
+        {
+          "text": "might",
+          "spoken": [
+            "might"
+          ],
+          "em": false,
+          "start": 67,
+          "end": 74
+        },
+        {
+          "text": "be",
+          "spoken": [
+            "be"
+          ],
+          "em": false,
+          "start": 76,
+          "end": 77
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 79,
+          "end": 84
+        },
+        {
+          "text": "head",
+          "spoken": [
+            "head"
+          ],
+          "em": false,
+          "start": 88,
+          "end": 91
+        },
+        {
+          "text": "start.",
+          "spoken": [
+            "start"
+          ],
+          "em": false,
+          "start": 94,
+          "end": 105
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "start": 122,
+      "end": 234,
+      "words": [
+        {
+          "text": "Someone",
+          "spoken": [
+            "someone"
+          ],
+          "em": false,
+          "start": 127,
+          "end": 143
+        },
+        {
+          "text": "makes",
+          "spoken": [
+            "makes"
+          ],
+          "em": false,
+          "start": 146,
+          "end": 148
+        },
+        {
+          "text": "it",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 149,
+          "end": 151
+        },
+        {
+          "text": "at",
+          "spoken": [
+            "at"
+          ],
+          "em": false,
+          "start": 154,
+          "end": 156
+        },
+        {
+          "text": "25,",
+          "spoken": [
+            "twenty",
+            "five"
+          ],
+          "em": false,
+          "start": 163,
+          "end": 182
+        },
+        {
+          "text": "and",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 193,
+          "end": 197
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 199,
+          "end": 202
+        },
+        {
+          "text": "go",
+          "spoken": [
+            "go"
+          ],
+          "em": false,
+          "start": 206,
+          "end": 209
+        },
+        {
+          "text": "quiet.",
+          "spoken": [
+            "quiet"
+          ],
+          "em": false,
+          "start": 221,
+          "end": 222
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "start": 234,
+      "end": 414,
+      "words": [
+        {
+          "text": "America's",
+          "spoken": [
+            "americas"
+          ],
+          "em": false,
+          "start": 239,
+          "end": 262
+        },
+        {
+          "text": "fastest-growing",
+          "spoken": [
+            "fastest",
+            "growing"
+          ],
+          "em": false,
+          "start": 266,
+          "end": 283
+        },
+        {
+          "text": "new",
+          "spoken": [
+            "new"
+          ],
+          "em": false,
+          "start": 286,
+          "end": 288
+        },
+        {
+          "text": "companies?",
+          "spoken": [
+            "companies"
+          ],
+          "em": false,
+          "start": 305,
+          "end": 306
+        },
+        {
+          "text": "Their",
+          "spoken": [
+            "their"
+          ],
+          "em": false,
+          "start": 318,
+          "end": 328
+        },
+        {
+          "text": "founders",
+          "spoken": [
+            "founders"
+          ],
+          "em": false,
+          "start": 331,
+          "end": 342
+        },
+        {
+          "text": "started",
+          "spoken": [
+            "started"
+          ],
+          "em": false,
+          "start": 348,
+          "end": 352
+        },
+        {
+          "text": "at",
+          "spoken": [
+            "at"
+          ],
+          "em": false,
+          "start": 355,
+          "end": 358
+        },
+        {
+          "text": "45,",
+          "spoken": [
+            "forty",
+            "five"
+          ],
+          "em": false,
+          "start": 362,
+          "end": 389
+        },
+        {
+          "text": "on",
+          "spoken": [
+            "on"
+          ],
+          "em": false,
+          "start": 391,
+          "end": 394
+        },
+        {
+          "text": "average.",
+          "spoken": [
+            "average"
+          ],
+          "em": false,
+          "start": 406,
+          "end": 407
+        }
+      ]
+    },
+    {
+      "id": "twice",
+      "start": 414,
+      "end": 549,
+      "words": [
+        {
+          "text": "Founders",
+          "spoken": [
+            "founders"
+          ],
+          "em": false,
+          "start": 419,
+          "end": 436
+        },
+        {
+          "text": "who",
+          "spoken": [
+            "who"
+          ],
+          "em": false,
+          "start": 439,
+          "end": 441
+        },
+        {
+          "text": "knew",
+          "spoken": [
+            "knew"
+          ],
+          "em": false,
+          "start": 442,
+          "end": 446
+        },
+        {
+          "text": "their",
+          "spoken": [
+            "their"
+          ],
+          "em": false,
+          "start": 451,
+          "end": 460
+        },
+        {
+          "text": "industry",
+          "spoken": [
+            "industry"
+          ],
+          "em": false,
+          "start": 468,
+          "end": 470
+        },
+        {
+          "text": "were",
+          "spoken": [
+            "were"
+          ],
+          "em": false,
+          "start": 473,
+          "end": 475
+        },
+        {
+          "text": "about",
+          "spoken": [
+            "about"
+          ],
+          "em": false,
+          "start": 485,
+          "end": 487
+        },
+        {
+          "text": "twice",
+          "spoken": [
+            "twice"
+          ],
+          "em": false,
+          "start": 490,
+          "end": 499
+        },
+        {
+          "text": "as",
+          "spoken": [
+            "as"
+          ],
+          "em": false,
+          "start": 502,
+          "end": 504
+        },
+        {
+          "text": "likely",
+          "spoken": [
+            "likely"
+          ],
+          "em": false,
+          "start": 514,
+          "end": 516
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 518,
+          "end": 522
+        },
+        {
+          "text": "build",
+          "spoken": [
+            "build"
+          ],
+          "em": false,
+          "start": 526,
+          "end": 528
+        },
+        {
+          "text": "one.",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 533,
+          "end": 534
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "start": 549,
+      "end": 769,
+      "words": [
+        {
+          "text": "Picture",
+          "spoken": [
+            "picture"
+          ],
+          "em": false,
+          "start": 554,
+          "end": 564
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 566,
+          "end": 569
+        },
+        {
+          "text": "cook.",
+          "spoken": [
+            "cook"
+          ],
+          "em": false,
+          "start": 578,
+          "end": 580
+        },
+        {
+          "text": "15",
+          "spoken": [
+            "fifteen"
+          ],
+          "em": false,
+          "start": 592,
+          "end": 612
+        },
+        {
+          "text": "years",
+          "spoken": [
+            "years"
+          ],
+          "em": false,
+          "start": 622,
+          "end": 624
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 626,
+          "end": 629
+        },
+        {
+          "text": "other",
+          "spoken": [
+            "other"
+          ],
+          "em": false,
+          "start": 636,
+          "end": 640
+        },
+        {
+          "text": "people's",
+          "spoken": [
+            "peoples"
+          ],
+          "em": false,
+          "start": 643,
+          "end": 654
+        },
+        {
+          "text": "kitchens.",
+          "spoken": [
+            "kitchens"
+          ],
+          "em": false,
+          "start": 659,
+          "end": 676
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 677,
+          "end": 680
+        },
+        {
+          "text": "suppliers.",
+          "spoken": [
+            "suppliers"
+          ],
+          "em": false,
+          "start": 684,
+          "end": 709
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 710,
+          "end": 713
+        },
+        {
+          "text": "rush.",
+          "spoken": [
+            "rush"
+          ],
+          "em": false,
+          "start": 727,
+          "end": 735
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 736,
+          "end": 737
+        },
+        {
+          "text": "mistakes.",
+          "spoken": [
+            "mistakes"
+          ],
+          "em": false,
+          "start": 749,
+          "end": 760
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 769,
+      "end": 997,
+      "words": [
+        {
+          "text": "You",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 774,
+          "end": 779
+        },
+        {
+          "text": "weren't",
+          "spoken": [
+            "werent"
+          ],
+          "em": false,
+          "start": 780,
+          "end": 787
+        },
+        {
+          "text": "falling",
+          "spoken": [
+            "falling"
+          ],
+          "em": false,
+          "start": 792,
+          "end": 800
+        },
+        {
+          "text": "behind.",
+          "spoken": [
+            "behind"
+          ],
+          "em": false,
+          "start": 804,
+          "end": 814
+        },
+        {
+          "text": "You",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 826,
+          "end": 830
+        },
+        {
+          "text": "were",
+          "spoken": [
+            "were"
+          ],
+          "em": false,
+          "start": 835,
+          "end": 838
+        },
+        {
+          "text": "learning.",
+          "spoken": [
+            "learning"
+          ],
+          "em": true,
+          "start": 850,
+          "end": 851
+        },
+        {
+          "text": "What",
+          "spoken": [
+            "what"
+          ],
+          "em": false,
+          "start": 868,
+          "end": 874
+        },
+        {
+          "text": "did",
+          "spoken": [
+            "did"
+          ],
+          "em": false,
+          "start": 876,
+          "end": 878
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 883,
+          "end": 886
+        },
+        {
+          "text": "hardest",
+          "spoken": [
+            "hardest"
+          ],
+          "em": false,
+          "start": 888,
+          "end": 898
+        },
+        {
+          "text": "years",
+          "spoken": [
+            "years"
+          ],
+          "em": false,
+          "start": 907,
+          "end": 910
+        },
+        {
+          "text": "teach",
+          "spoken": [
+            "teach"
+          ],
+          "em": false,
+          "start": 912,
+          "end": 919
+        },
+        {
+          "text": "you?",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 922,
+          "end": 931
+        }
+      ]
+    }
+  ]
+}

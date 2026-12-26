@@ -1,0 +1,13 @@
+{
+  "slug": "gym-membership-not-yet",
+  "title": "Don't Buy That Gym Membership Yet",
+  "substyle": "voltage",
+  "scenes": [
+    { "id": "hook", "say": "You're about to buy something for someone who doesn't *exist*." },
+    { "id": "ghost", "say": "January you. Up at {6|six}. Never skips." },
+    { "id": "proof", "say": "In one study, monthly gym members paid over {$17|seventeen dollars} a visit. They could have paid {$10|ten}." },
+    { "id": "cost", "say": "On average, they gave up {$600|six hundred dollars}." },
+    { "id": "rule", "say": "First, pay per visit for a month. Count. Then choose." },
+    { "id": "payoff", "say": "Don't pay for who you *hope* to be. Pay for who shows up. What do you pay for and never use?" }
+  ]
+}

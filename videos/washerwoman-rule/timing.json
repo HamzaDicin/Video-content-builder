@@ -7,7 +7,7 @@
     {
       "id": "hook",
       "start": 0,
-      "end": 233,
+      "end": 230,
       "words": [
         {
           "text": "She",
@@ -62,7 +62,7 @@
           ],
           "em": false,
           "start": 72,
-          "end": 103
+          "end": 89
         },
         {
           "text": "Then",
@@ -70,7 +70,7 @@
             "then"
           ],
           "em": false,
-          "start": 107,
+          "start": 103,
           "end": 112
         },
         {
@@ -112,14 +112,14 @@
           ],
           "em": false,
           "start": 142,
-          "end": 225
+          "end": 213
         }
       ]
     },
     {
       "id": "who",
-      "start": 233,
-      "end": 418,
+      "start": 230,
+      "end": 411,
       "words": [
         {
           "text": "Oseola",
@@ -127,7 +127,7 @@
             "oseola"
           ],
           "em": false,
-          "start": 238,
+          "start": 235,
           "end": 253
         },
         {
@@ -263,14 +263,14 @@
           ],
           "em": true,
           "start": 401,
-          "end": 417
+          "end": 402
         }
       ]
     },
     {
       "id": "rule",
-      "start": 418,
-      "end": 633,
+      "start": 411,
+      "end": 625,
       "words": [
         {
           "text": "Her",
@@ -278,7 +278,7 @@
             "her"
           ],
           "em": false,
-          "start": 419,
+          "start": 416,
           "end": 422
         },
         {
@@ -297,7 +297,7 @@
           ],
           "em": false,
           "start": 438,
-          "end": 454
+          "end": 440
         },
         {
           "text": "Money",
@@ -305,7 +305,7 @@
             "money"
           ],
           "em": false,
-          "start": 461,
+          "start": 452,
           "end": 464
         },
         {
@@ -342,7 +342,7 @@
           ],
           "em": false,
           "start": 496,
-          "end": 510
+          "end": 498
         },
         {
           "text": "It",
@@ -350,7 +350,7 @@
             "it"
           ],
           "em": false,
-          "start": 513,
+          "start": 509,
           "end": 520
         },
         {
@@ -387,7 +387,7 @@
           ],
           "em": true,
           "start": 552,
-          "end": 569
+          "end": 554
         },
         {
           "text": "It",
@@ -395,7 +395,7 @@
             "it"
           ],
           "em": false,
-          "start": 573,
+          "start": 568,
           "end": 576
         },
         {
@@ -423,14 +423,14 @@
           ],
           "em": false,
           "start": 604,
-          "end": 631
+          "end": 617
         }
       ]
     },
     {
       "id": "turn",
-      "start": 633,
-      "end": 752,
+      "start": 625,
+      "end": 734,
       "words": [
         {
           "text": "At",
@@ -438,7 +438,7 @@
             "at"
           ],
           "em": false,
-          "start": 634,
+          "start": 630,
           "end": 636
         },
         {
@@ -521,13 +521,13 @@
           ],
           "em": true,
           "start": 722,
-          "end": 750
+          "end": 724
         }
       ]
     },
     {
       "id": "payoff",
-      "start": 752,
+      "start": 734,
       "end": 1033,
       "words": [
         {
@@ -536,7 +536,7 @@
             "small"
           ],
           "em": false,
-          "start": 753,
+          "start": 739,
           "end": 760
         },
         {
@@ -609,7 +609,7 @@
           ],
           "em": false,
           "start": 825,
-          "end": 832
+          "end": 826
         },
         {
           "text": "So",
@@ -617,7 +617,7 @@
             "so"
           ],
           "em": false,
-          "start": 834,
+          "start": 826,
           "end": 839
         },
         {
@@ -645,7 +645,7 @@
           ],
           "em": false,
           "start": 868,
-          "end": 888
+          "end": 869
         },
         {
           "text": "Nothing",
@@ -653,7 +653,7 @@
             "nothing"
           ],
           "em": false,
-          "start": 890,
+          "start": 873,
           "end": 897
         },
         {
@@ -672,7 +672,7 @@
           ],
           "em": false,
           "start": 915,
-          "end": 927
+          "end": 916
         },
         {
           "text": "Who",
@@ -680,7 +680,7 @@
             "who"
           ],
           "em": false,
-          "start": 930,
+          "start": 924,
           "end": 932
         },
         {

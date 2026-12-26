@@ -21,4 +21,9 @@ export const loudness = (file, pre = 'anull') => {
   if (!m) throw new Error(`Could not measure loudness of ${file}\n${r.stderr.slice(-800)}`);
   return JSON.parse(m[0]);
 };
+/** Pauses of 0.2s or more, as [{start,end}] in seconds. */
+export const silences = (file) => {
+  const { stderr } = spawnSync('ffmpeg', ['-hide_banner', '-i', file, '-af', 'silencedetect=noise=-35dB:d=0.2', '-f', 'null', '-'], { encoding: 'utf8' });
+  return [...stderr.matchAll(/silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)/g)].map((m) => ({ start: Number(m[1]), end: Number(m[2]) }));
+};
 export const main = (fn) => fn().catch((e) => { console.error(`\n✖ ${e.message}`); process.exit(1); });

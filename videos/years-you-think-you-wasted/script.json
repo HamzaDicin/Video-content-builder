@@ -1,0 +1,13 @@
+{
+  "slug": "years-you-think-you-wasted",
+  "title": "The Years You Think You Wasted",
+  "substyle": "marble",
+  "scenes": [
+    { "id": "hook", "captions": false, "say": "[gently] The years you think you *wasted* might be your head start." },
+    { "id": "fear", "say": "Someone makes it at {25|twenty-five}, and you go quiet." },
+    { "id": "turn", "say": "America's fastest-growing new companies? Their founders started at {45|forty-five}, on average." },
+    { "id": "twice", "say": "Founders who knew their industry were about twice as likely to build one." },
+    { "id": "cook", "say": "Picture a cook. {15|Fifteen} years in other people's kitchens. The suppliers. The rush. The mistakes." },
+    { "id": "payoff", "say": "[warmly] You weren't falling behind. You were *learning*. What did your hardest years teach you?" }
+  ]
+}

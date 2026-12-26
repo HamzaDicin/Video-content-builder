@@ -8,8 +8,8 @@
 //   node scripts/voice.mjs <slug> retime                   re-align the saved take after caption-only edits
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { buildTiming, charsToWords, parseHeard, validateScript, voiceText } from './lib/script.mjs';
-import { main, probe, readJson, ROOT, videoDir, writeJson } from './lib/util.mjs';
+import { buildTiming, charsToWords, parseHeard, snapToSilences, validateScript, voiceText } from './lib/script.mjs';
+import { main, probe, readJson, ROOT, silences, videoDir, writeJson } from './lib/util.mjs';
 
 const [slug, mode, audioArg, wordsArg] = process.argv.slice(2);
 
@@ -58,7 +58,7 @@ main(async () => {
   const audioSeconds = Number(probe(mp3).format.duration);
   if (Math.abs(heard.at(-1).end - audioSeconds) > 3)
     throw new Error(`Word timings end at ${heard.at(-1).end}s but the audio lasts ${audioSeconds.toFixed(1)}s: wrong file or an incomplete word list`);
-  const timing = buildTiming(script, heard, audioSeconds);
+  const timing = buildTiming(script, snapToSilences(heard, silences(mp3)), audioSeconds);
   if (timing.matched < 0.85)
     throw new Error(`Only ${Math.round(timing.matched * 100)}% of the script was heard in the audio: the take does not match script.json`);
   writeJson(heardFile, heard);

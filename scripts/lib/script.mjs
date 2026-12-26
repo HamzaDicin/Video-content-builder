@@ -99,6 +99,28 @@ export const align = (want, heardRaw) => {
   return { words: out, matched: out.filter((w) => w.exact).length / n };
 };
 
+/**
+ * ElevenLabs can report the first word after a pause up to 0.7s late. Where the audio shows
+ * sound resuming just before a sentence or clause starts, trust the audio.
+ * `silences` is [{start,end}] in seconds.
+ */
+export const snapToSilences = (heard, silences) => {
+  const out = heard.map((w) => ({ ...w }));
+  for (const gap of silences) {
+    let best = -1;
+    for (let i = 1; i < out.length; i++) {
+      if (!/[.,!?;:…—]["”']?$/.test(out[i - 1].text)) continue;
+      if (best < 0 || Math.abs(heard[i].start - gap.end) < Math.abs(heard[best].start - gap.end)) best = i;
+    }
+    if (best < 0) continue;
+    const late = heard[best].start - gap.end;
+    if (late < 0.05 || late > 0.8 || gap.end <= out[best - 1].start) continue;
+    out[best].start = gap.end;
+    out[best - 1].end = Math.max(out[best - 1].start + 0.05, Math.min(out[best - 1].end, gap.start));
+  }
+  return out;
+};
+
 export const FPS = 30;
 const TAIL_SECONDS = 2.2; // the sign-off holds after the last word
 

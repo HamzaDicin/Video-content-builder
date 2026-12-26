@@ -1,0 +1,683 @@
+{
+  "fps": 30,
+  "audioSeconds": 29.805714,
+  "matched": 1,
+  "durationInFrames": 960,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 116,
+      "words": [
+        {
+          "text": "You're",
+          "spoken": [
+            "youre"
+          ],
+          "em": false,
+          "start": 1,
+          "end": 8
+        },
+        {
+          "text": "about",
+          "spoken": [
+            "about"
+          ],
+          "em": false,
+          "start": 8,
+          "end": 15
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 15,
+          "end": 20
+        },
+        {
+          "text": "buy",
+          "spoken": [
+            "buy"
+          ],
+          "em": false,
+          "start": 20,
+          "end": 28
+        },
+        {
+          "text": "something",
+          "spoken": [
+            "something"
+          ],
+          "em": false,
+          "start": 28,
+          "end": 44
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 44,
+          "end": 47
+        },
+        {
+          "text": "someone",
+          "spoken": [
+            "someone"
+          ],
+          "em": false,
+          "start": 47,
+          "end": 61
+        },
+        {
+          "text": "who",
+          "spoken": [
+            "who"
+          ],
+          "em": false,
+          "start": 61,
+          "end": 71
+        },
+        {
+          "text": "doesn't",
+          "spoken": [
+            "doesnt"
+          ],
+          "em": false,
+          "start": 71,
+          "end": 83
+        },
+        {
+          "text": "exist.",
+          "spoken": [
+            "exist"
+          ],
+          "em": true,
+          "start": 83,
+          "end": 102
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "start": 116,
+      "end": 242,
+      "words": [
+        {
+          "text": "January",
+          "spoken": [
+            "january"
+          ],
+          "em": false,
+          "start": 121,
+          "end": 142
+        },
+        {
+          "text": "you.",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 142,
+          "end": 155
+        },
+        {
+          "text": "Up",
+          "spoken": [
+            "up"
+          ],
+          "em": false,
+          "start": 168,
+          "end": 173
+        },
+        {
+          "text": "at",
+          "spoken": [
+            "at"
+          ],
+          "em": false,
+          "start": 173,
+          "end": 176
+        },
+        {
+          "text": "6.",
+          "spoken": [
+            "six"
+          ],
+          "em": false,
+          "start": 176,
+          "end": 196
+        },
+        {
+          "text": "Never",
+          "spoken": [
+            "never"
+          ],
+          "em": false,
+          "start": 202,
+          "end": 213
+        },
+        {
+          "text": "skips.",
+          "spoken": [
+            "skips"
+          ],
+          "em": false,
+          "start": 213,
+          "end": 232
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "start": 242,
+      "end": 437,
+      "words": [
+        {
+          "text": "In",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 247,
+          "end": 251
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 251,
+          "end": 258
+        },
+        {
+          "text": "study,",
+          "spoken": [
+            "study"
+          ],
+          "em": false,
+          "start": 258,
+          "end": 275
+        },
+        {
+          "text": "monthly",
+          "spoken": [
+            "monthly"
+          ],
+          "em": false,
+          "start": 280,
+          "end": 294
+        },
+        {
+          "text": "gym",
+          "spoken": [
+            "gym"
+          ],
+          "em": false,
+          "start": 294,
+          "end": 302
+        },
+        {
+          "text": "members",
+          "spoken": [
+            "members"
+          ],
+          "em": false,
+          "start": 302,
+          "end": 314
+        },
+        {
+          "text": "paid",
+          "spoken": [
+            "paid"
+          ],
+          "em": false,
+          "start": 314,
+          "end": 322
+        },
+        {
+          "text": "over",
+          "spoken": [
+            "over"
+          ],
+          "em": false,
+          "start": 322,
+          "end": 331
+        },
+        {
+          "text": "$17",
+          "spoken": [
+            "seventeen",
+            "dollars"
+          ],
+          "em": false,
+          "start": 331,
+          "end": 365
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 365,
+          "end": 368
+        },
+        {
+          "text": "visit.",
+          "spoken": [
+            "visit"
+          ],
+          "em": false,
+          "start": 368,
+          "end": 382
+        },
+        {
+          "text": "They",
+          "spoken": [
+            "they"
+          ],
+          "em": false,
+          "start": 394,
+          "end": 398
+        },
+        {
+          "text": "could",
+          "spoken": [
+            "could"
+          ],
+          "em": false,
+          "start": 398,
+          "end": 403
+        },
+        {
+          "text": "have",
+          "spoken": [
+            "have"
+          ],
+          "em": false,
+          "start": 403,
+          "end": 407
+        },
+        {
+          "text": "paid",
+          "spoken": [
+            "paid"
+          ],
+          "em": false,
+          "start": 407,
+          "end": 416
+        },
+        {
+          "text": "$10.",
+          "spoken": [
+            "ten"
+          ],
+          "em": false,
+          "start": 416,
+          "end": 429
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "start": 437,
+      "end": 540,
+      "words": [
+        {
+          "text": "On",
+          "spoken": [
+            "on"
+          ],
+          "em": false,
+          "start": 442,
+          "end": 448
+        },
+        {
+          "text": "average,",
+          "spoken": [
+            "average"
+          ],
+          "em": false,
+          "start": 448,
+          "end": 464
+        },
+        {
+          "text": "they",
+          "spoken": [
+            "they"
+          ],
+          "em": false,
+          "start": 470,
+          "end": 474
+        },
+        {
+          "text": "gave",
+          "spoken": [
+            "gave"
+          ],
+          "em": false,
+          "start": 474,
+          "end": 479
+        },
+        {
+          "text": "up",
+          "spoken": [
+            "up"
+          ],
+          "em": false,
+          "start": 479,
+          "end": 484
+        },
+        {
+          "text": "$600.",
+          "spoken": [
+            "six",
+            "hundred",
+            "dollars"
+          ],
+          "em": false,
+          "start": 484,
+          "end": 532
+        }
+      ]
+    },
+    {
+      "id": "rule",
+      "start": 540,
+      "end": 696,
+      "words": [
+        {
+          "text": "First,",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 545,
+          "end": 562
+        },
+        {
+          "text": "pay",
+          "spoken": [
+            "pay"
+          ],
+          "em": false,
+          "start": 569,
+          "end": 576
+        },
+        {
+          "text": "per",
+          "spoken": [
+            "per"
+          ],
+          "em": false,
+          "start": 576,
+          "end": 581
+        },
+        {
+          "text": "visit",
+          "spoken": [
+            "visit"
+          ],
+          "em": false,
+          "start": 581,
+          "end": 590
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 590,
+          "end": 599
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 599,
+          "end": 601
+        },
+        {
+          "text": "month.",
+          "spoken": [
+            "month"
+          ],
+          "em": false,
+          "start": 601,
+          "end": 615
+        },
+        {
+          "text": "Count.",
+          "spoken": [
+            "count"
+          ],
+          "em": false,
+          "start": 626,
+          "end": 641
+        },
+        {
+          "text": "Then",
+          "spoken": [
+            "then"
+          ],
+          "em": false,
+          "start": 652,
+          "end": 668
+        },
+        {
+          "text": "choose.",
+          "spoken": [
+            "choose"
+          ],
+          "em": false,
+          "start": 668,
+          "end": 686
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 696,
+      "end": 960,
+      "words": [
+        {
+          "text": "Don't",
+          "spoken": [
+            "dont"
+          ],
+          "em": false,
+          "start": 701,
+          "end": 709
+        },
+        {
+          "text": "pay",
+          "spoken": [
+            "pay"
+          ],
+          "em": false,
+          "start": 709,
+          "end": 716
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 716,
+          "end": 721
+        },
+        {
+          "text": "who",
+          "spoken": [
+            "who"
+          ],
+          "em": false,
+          "start": 721,
+          "end": 725
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 725,
+          "end": 731
+        },
+        {
+          "text": "hope",
+          "spoken": [
+            "hope"
+          ],
+          "em": true,
+          "start": 731,
+          "end": 741
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 741,
+          "end": 746
+        },
+        {
+          "text": "be.",
+          "spoken": [
+            "be"
+          ],
+          "em": false,
+          "start": 746,
+          "end": 754
+        },
+        {
+          "text": "Pay",
+          "spoken": [
+            "pay"
+          ],
+          "em": false,
+          "start": 767,
+          "end": 774
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 774,
+          "end": 781
+        },
+        {
+          "text": "who",
+          "spoken": [
+            "who"
+          ],
+          "em": false,
+          "start": 781,
+          "end": 786
+        },
+        {
+          "text": "shows",
+          "spoken": [
+            "shows"
+          ],
+          "em": false,
+          "start": 786,
+          "end": 798
+        },
+        {
+          "text": "up.",
+          "spoken": [
+            "up"
+          ],
+          "em": false,
+          "start": 798,
+          "end": 809
+        },
+        {
+          "text": "What",
+          "spoken": [
+            "what"
+          ],
+          "em": false,
+          "start": 823,
+          "end": 828
+        },
+        {
+          "text": "do",
+          "spoken": [
+            "do"
+          ],
+          "em": false,
+          "start": 828,
+          "end": 832
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 832,
+          "end": 836
+        },
+        {
+          "text": "pay",
+          "spoken": [
+            "pay"
+          ],
+          "em": false,
+          "start": 836,
+          "end": 844
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 844,
+          "end": 854
+        },
+        {
+          "text": "and",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 854,
+          "end": 861
+        },
+        {
+          "text": "never",
+          "spoken": [
+            "never"
+          ],
+          "em": false,
+          "start": 861,
+          "end": 872
+        },
+        {
+          "text": "use?",
+          "spoken": [
+            "use"
+          ],
+          "em": false,
+          "start": 872,
+          "end": 889
+        }
+      ]
+    }
+  ]
+}

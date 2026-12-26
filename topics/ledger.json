@@ -35,7 +35,9 @@
     "topic": "In a study of three US gyms, people on a monthly plan paid more than $17 a visit when they could have paid $10, because they bought for the person they hoped to become",
     "hook": "You're about to buy something for someone who doesn't exist.",
     "example": "DellaVigna and Malmendier gym study: 7,752 members, over $17 a visit versus $10, about $600 forgone",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "voltage",
+    "seconds": 32
   },
   {
     "date": "2026-12-26",
@@ -43,6 +45,8 @@
     "topic": "Founders of America's fastest-growing new companies were 45 on average when they started, and those with at least three years in the same industry were about twice as likely to build one, so the years you call wasted may be your head start",
     "hook": "The years you think you wasted might be your head start.",
     "example": "Azoulay, Jones, Kim and Miranda founder-age study (average 45.0); hypothetical cook with fifteen years in other people's kitchens",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "marble",
+    "seconds": 33
   }
 ]

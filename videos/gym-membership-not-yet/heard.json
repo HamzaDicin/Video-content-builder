@@ -1,0 +1,367 @@
+[
+  {
+    "text": "You're",
+    "start": 0.04,
+    "end": 0.25
+  },
+  {
+    "text": "about",
+    "start": 0.25,
+    "end": 0.5
+  },
+  {
+    "text": "to",
+    "start": 0.5,
+    "end": 0.65
+  },
+  {
+    "text": "buy",
+    "start": 0.65,
+    "end": 0.94
+  },
+  {
+    "text": "something",
+    "start": 0.94,
+    "end": 1.45
+  },
+  {
+    "text": "for",
+    "start": 1.45,
+    "end": 1.56
+  },
+  {
+    "text": "someone",
+    "start": 1.56,
+    "end": 2.05
+  },
+  {
+    "text": "who",
+    "start": 2.05,
+    "end": 2.36
+  },
+  {
+    "text": "doesn't",
+    "start": 2.36,
+    "end": 2.77
+  },
+  {
+    "text": "exist.",
+    "start": 2.77,
+    "end": 3.4
+  },
+  {
+    "text": "January",
+    "start": 4.02,
+    "end": 4.72
+  },
+  {
+    "text": "you.",
+    "start": 4.72,
+    "end": 5.15
+  },
+  {
+    "text": "Up",
+    "start": 5.61,
+    "end": 5.76
+  },
+  {
+    "text": "at",
+    "start": 5.76,
+    "end": 5.87
+  },
+  {
+    "text": "six.",
+    "start": 5.87,
+    "end": 6.52
+  },
+  {
+    "text": "Never",
+    "start": 6.72,
+    "end": 7.1
+  },
+  {
+    "text": "skips.",
+    "start": 7.1,
+    "end": 7.72
+  },
+  {
+    "text": "In",
+    "start": 8.24,
+    "end": 8.36
+  },
+  {
+    "text": "one",
+    "start": 8.36,
+    "end": 8.6
+  },
+  {
+    "text": "study,",
+    "start": 8.6,
+    "end": 9.15
+  },
+  {
+    "text": "monthly",
+    "start": 9.33,
+    "end": 9.81
+  },
+  {
+    "text": "gym",
+    "start": 9.81,
+    "end": 10.08
+  },
+  {
+    "text": "members",
+    "start": 10.08,
+    "end": 10.48
+  },
+  {
+    "text": "paid",
+    "start": 10.48,
+    "end": 10.74
+  },
+  {
+    "text": "over",
+    "start": 10.74,
+    "end": 11.03
+  },
+  {
+    "text": "seventeen",
+    "start": 11.03,
+    "end": 11.76
+  },
+  {
+    "text": "dollars",
+    "start": 11.76,
+    "end": 12.15
+  },
+  {
+    "text": "a",
+    "start": 12.15,
+    "end": 12.27
+  },
+  {
+    "text": "visit.",
+    "start": 12.27,
+    "end": 12.74
+  },
+  {
+    "text": "They",
+    "start": 13.13,
+    "end": 13.27
+  },
+  {
+    "text": "could",
+    "start": 13.27,
+    "end": 13.42
+  },
+  {
+    "text": "have",
+    "start": 13.42,
+    "end": 13.57
+  },
+  {
+    "text": "paid",
+    "start": 13.57,
+    "end": 13.85
+  },
+  {
+    "text": "ten.",
+    "start": 13.85,
+    "end": 14.3
+  },
+  {
+    "text": "On",
+    "start": 14.73,
+    "end": 14.94
+  },
+  {
+    "text": "average,",
+    "start": 14.94,
+    "end": 15.45
+  },
+  {
+    "text": "they",
+    "start": 15.65,
+    "end": 15.8
+  },
+  {
+    "text": "gave",
+    "start": 15.8,
+    "end": 15.98
+  },
+  {
+    "text": "up",
+    "start": 15.98,
+    "end": 16.12
+  },
+  {
+    "text": "six",
+    "start": 16.12,
+    "end": 16.58
+  },
+  {
+    "text": "hundred",
+    "start": 16.58,
+    "end": 17.12
+  },
+  {
+    "text": "dollars.",
+    "start": 17.12,
+    "end": 17.73
+  },
+  {
+    "text": "First,",
+    "start": 18.15,
+    "end": 18.72
+  },
+  {
+    "text": "pay",
+    "start": 18.97,
+    "end": 19.21
+  },
+  {
+    "text": "per",
+    "start": 19.21,
+    "end": 19.37
+  },
+  {
+    "text": "visit",
+    "start": 19.37,
+    "end": 19.68
+  },
+  {
+    "text": "for",
+    "start": 19.68,
+    "end": 19.95
+  },
+  {
+    "text": "a",
+    "start": 19.95,
+    "end": 20.03
+  },
+  {
+    "text": "month.",
+    "start": 20.03,
+    "end": 20.5
+  },
+  {
+    "text": "Count.",
+    "start": 20.88,
+    "end": 21.35
+  },
+  {
+    "text": "Then",
+    "start": 21.72,
+    "end": 22.28
+  },
+  {
+    "text": "choose.",
+    "start": 22.28,
+    "end": 22.87
+  },
+  {
+    "text": "Don't",
+    "start": 23.37,
+    "end": 23.62
+  },
+  {
+    "text": "pay",
+    "start": 23.62,
+    "end": 23.86
+  },
+  {
+    "text": "for",
+    "start": 23.86,
+    "end": 24.02
+  },
+  {
+    "text": "who",
+    "start": 24.02,
+    "end": 24.18
+  },
+  {
+    "text": "you",
+    "start": 24.18,
+    "end": 24.38
+  },
+  {
+    "text": "hope",
+    "start": 24.38,
+    "end": 24.7
+  },
+  {
+    "text": "to",
+    "start": 24.7,
+    "end": 24.85
+  },
+  {
+    "text": "be.",
+    "start": 24.85,
+    "end": 25.13
+  },
+  {
+    "text": "Pay",
+    "start": 25.57,
+    "end": 25.8
+  },
+  {
+    "text": "for",
+    "start": 25.8,
+    "end": 26.02
+  },
+  {
+    "text": "who",
+    "start": 26.02,
+    "end": 26.19
+  },
+  {
+    "text": "shows",
+    "start": 26.19,
+    "end": 26.6
+  },
+  {
+    "text": "up.",
+    "start": 26.6,
+    "end": 26.95
+  },
+  {
+    "text": "What",
+    "start": 27.44,
+    "end": 27.6
+  },
+  {
+    "text": "do",
+    "start": 27.6,
+    "end": 27.74
+  },
+  {
+    "text": "you",
+    "start": 27.74,
+    "end": 27.88
+  },
+  {
+    "text": "pay",
+    "start": 27.88,
+    "end": 28.12
+  },
+  {
+    "text": "for",
+    "start": 28.12,
+    "end": 28.45
+  },
+  {
+    "text": "and",
+    "start": 28.45,
+    "end": 28.7
+  },
+  {
+    "text": "never",
+    "start": 28.7,
+    "end": 29.05
+  },
+  {
+    "text": "use?",
+    "start": 29.05,
+    "end": 29.62
+  }
+]
