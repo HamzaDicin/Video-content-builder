@@ -45,6 +45,7 @@ Checked 27 December 2026. The story is well documented, but evidence of demand i
 
 **Limits the script must respect**
 
+- Do not say she "had no idea" how close she was. Several accounts (e.g. https://www.epm.org/resources/2010/Jan/21/florence-chadwick-and-fog/) say her mother and trainer told her; she could not see it. Found after the first render, 27 December 2026.
 - Do not say fog was the only reason she stopped. The 1952 report blamed cold currents; the fog is her own explanation.
 - Do not say the second swim was in the same fog. Some accounts say so, another says she could see land.
 - Do not call her weak or say she "failed". Getting out of cold water was a sound decision. What she did next is the point.

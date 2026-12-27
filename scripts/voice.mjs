@@ -6,7 +6,8 @@
 //                                                          "word start end" lines or the connector's words JSON)
 //   node scripts/voice.mjs <slug> generate                 call the API directly (needs ELEVENLABS_API_KEY)
 //   node scripts/voice.mjs <slug> retime                   re-align the saved take after caption-only edits
-import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { buildTiming, charsToWords, parseHeard, snapToSilences, validateScript, voiceText } from './lib/script.mjs';
 import { main, probe, readJson, ROOT, silences, videoDir, writeJson } from './lib/util.mjs';
@@ -30,6 +31,7 @@ main(async () => {
   }
 
   let heard;
+  let take = mp3; // an import is checked where it is; voice.mp3 is only replaced once it passes
   if (mode === 'generate') {
     const key = process.env.ELEVENLABS_API_KEY;
     if (!key) throw new Error('ELEVENLABS_API_KEY is not set. Use the ElevenLabs connector and "import" instead.');
@@ -50,17 +52,19 @@ main(async () => {
     if (/^https:/.test(audioArg)) {
       const res = await fetch(audioArg).catch((e) => ({ ok: false, status: e.cause?.message ?? e.message }));
       if (!res.ok) throw new Error(`Download failed (${res.status}). The host may be blocked: use the fallback_download_url.`);
-      writeFileSync(mp3, Buffer.from(await res.arrayBuffer()));
-    } else if (path.resolve(audioArg) !== mp3) copyFileSync(audioArg, mp3);
+      take = path.join(mkdtempSync(path.join(tmpdir(), 'voice-')), 'take.mp3');
+      writeFileSync(take, Buffer.from(await res.arrayBuffer()));
+    } else take = path.resolve(audioArg);
   } else if (mode === 'retime') heard = readJson(heardFile);
   else throw new Error('Mode must be text, import, generate or retime');
 
-  const audioSeconds = Number(probe(mp3).format.duration);
+  const audioSeconds = Number(probe(take).format.duration);
   if (Math.abs(heard.at(-1).end - audioSeconds) > 3)
     throw new Error(`Word timings end at ${heard.at(-1).end}s but the audio lasts ${audioSeconds.toFixed(1)}s: wrong file or an incomplete word list`);
-  const timing = buildTiming(script, snapToSilences(heard, silences(mp3)), audioSeconds);
+  const timing = buildTiming(script, snapToSilences(heard, silences(take)), audioSeconds);
   if (timing.matched < 0.85)
     throw new Error(`Only ${Math.round(timing.matched * 100)}% of the script was heard in the audio: the take does not match script.json`);
+  if (take !== mp3) copyFileSync(take, mp3);
   writeJson(heardFile, heard);
   writeJson(path.join(dir, 'timing.json'), timing);
   console.log(`voice.mp3 ${audioSeconds.toFixed(1)}s, ${Math.round(timing.matched * 100)}% matched, video ${(timing.durationInFrames / timing.fps).toFixed(1)}s`);

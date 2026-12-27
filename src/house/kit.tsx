@@ -48,8 +48,8 @@ export const Headline: FC<{ lines: [string, number][]; size?: number; color?: st
   return (
     <div style={{ fontFamily: FONT.display, fontSize: size, lineHeight: 1.08, color: color ?? theme.fg, textTransform: 'uppercase', textAlign: align, ...style }}>
       {lines.map(([text, from], i) => (
-        <div key={i} style={{ overflow: 'hidden', whiteSpace: 'nowrap', padding: '0.05em 0', visibility: p(from - 1, 2) > 0 ? 'visible' : 'hidden' }}>
-          <div style={{ translate: `0 ${(1 - p(from, 12)) * 105}%` }}>
+        <div key={i} style={{ overflow: 'hidden', whiteSpace: 'nowrap', padding: '0.05em 0 0.25em', marginBottom: '-0.2em', visibility: p(from - 1, 2) > 0 ? 'visible' : 'hidden' }}>
+          <div style={{ translate: `0 ${(1 - p(from, 12)) * 130}%` }}>
             {text.split(/(\*[^*]+\*)/).map((part, k) => part.startsWith('*')
               ? <span key={k} style={{ fontFamily: FONT.serif, fontStyle: 'italic', textTransform: 'none', color: theme.accent, fontSize: '1.16em', lineHeight: 0.8 }}>{part.slice(1, -1)}</span>
               : part)}

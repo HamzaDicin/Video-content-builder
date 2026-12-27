@@ -1,0 +1,13 @@
+{
+  "slug": "everyone-looks-fine",
+  "title": "Everyone Looks Fine. So Do You.",
+  "substyle": "midnight",
+  "scenes": [
+    { "id": "hook", "say": "Everyone around you looks fine. [pause] So do you.", "captions": false },
+    { "id": "week", "say": "Nobody sees what this week *took*." },
+    { "id": "proof", "say": "In one survey, {8|eight} in {10|ten} Americans felt pressure to look happier than they are during the holidays." },
+    { "id": "door", "say": "That calm face next door? It might be a *mask*." },
+    { "id": "payoff", "say": "You're comparing your real life with their *brave* face. You're not the only one. Take one small step. Even rest counts." },
+    { "id": "send", "say": "Send this to the one who always says, \"I'm *fine*.\"" }
+  ]
+}

@@ -55,7 +55,9 @@
     "topic": "Florence Chadwick gave up her 1952 Catalina Channel swim less than a mile from shore, with only fog in front of her, then went back two months later and finished: not seeing the finish does not mean it is far",
     "hook": "She quit less than a mile from the finish.",
     "example": "Florence Chadwick, Catalina Channel, July and September 1952",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "midnight",
+    "seconds": 32
   },
   {
     "date": "2026-12-27",
@@ -63,6 +65,8 @@
     "topic": "Everyone around you looks like they are coping, but so do you, and eight in ten Americans surveyed feel pressure to look happier than they are during the holidays: you are comparing your real life with other people's brave face",
     "hook": "Everyone around you looks fine. So do you.",
     "example": "LifeStance Health survey, October 2026: 80% of 1,000 US adults; ten windows with smiling masks",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "midnight",
+    "seconds": 32
   }
 ]

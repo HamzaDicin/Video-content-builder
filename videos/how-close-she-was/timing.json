@@ -1,0 +1,707 @@
+{
+  "fps": 30,
+  "audioSeconds": 29.570612,
+  "matched": 1,
+  "durationInFrames": 954,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 139,
+      "words": [
+        {
+          "text": "She",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 7
+        },
+        {
+          "text": "quit",
+          "spoken": [
+            "quit"
+          ],
+          "em": false,
+          "start": 10,
+          "end": 17
+        },
+        {
+          "text": "less",
+          "spoken": [
+            "less"
+          ],
+          "em": false,
+          "start": 22,
+          "end": 26
+        },
+        {
+          "text": "than",
+          "spoken": [
+            "than"
+          ],
+          "em": false,
+          "start": 29,
+          "end": 31
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 34,
+          "end": 36
+        },
+        {
+          "text": "mile",
+          "spoken": [
+            "mile"
+          ],
+          "em": false,
+          "start": 38,
+          "end": 46
+        },
+        {
+          "text": "from",
+          "spoken": [
+            "from"
+          ],
+          "em": false,
+          "start": 48,
+          "end": 53
+        },
+        {
+          "text": "shore.",
+          "spoken": [
+            "shore"
+          ],
+          "em": false,
+          "start": 55,
+          "end": 70
+        },
+        {
+          "text": "She",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 84,
+          "end": 89
+        },
+        {
+          "text": "had",
+          "spoken": [
+            "had"
+          ],
+          "em": false,
+          "start": 91,
+          "end": 96
+        },
+        {
+          "text": "no",
+          "spoken": [
+            "no"
+          ],
+          "em": false,
+          "start": 101,
+          "end": 106
+        },
+        {
+          "text": "idea.",
+          "spoken": [
+            "idea"
+          ],
+          "em": true,
+          "start": 108,
+          "end": 125
+        }
+      ]
+    },
+    {
+      "id": "fog",
+      "start": 139,
+      "end": 357,
+      "words": [
+        {
+          "text": "Florence",
+          "spoken": [
+            "florence"
+          ],
+          "em": false,
+          "start": 144,
+          "end": 156
+        },
+        {
+          "text": "Chadwick",
+          "spoken": [
+            "chadwick"
+          ],
+          "em": false,
+          "start": 158,
+          "end": 173
+        },
+        {
+          "text": "is",
+          "spoken": [
+            "is"
+          ],
+          "em": false,
+          "start": 175,
+          "end": 178
+        },
+        {
+          "text": "swimming",
+          "spoken": [
+            "swimming"
+          ],
+          "em": false,
+          "start": 180,
+          "end": 190
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 192,
+          "end": 194
+        },
+        {
+          "text": "Catalina",
+          "spoken": [
+            "catalina"
+          ],
+          "em": false,
+          "start": 197,
+          "end": 211
+        },
+        {
+          "text": "Channel.",
+          "spoken": [
+            "channel"
+          ],
+          "em": false,
+          "start": 214,
+          "end": 228
+        },
+        {
+          "text": "Cold.",
+          "spoken": [
+            "cold"
+          ],
+          "em": false,
+          "start": 242,
+          "end": 259
+        },
+        {
+          "text": "Exhausted.",
+          "spoken": [
+            "exhausted"
+          ],
+          "em": false,
+          "start": 271,
+          "end": 295
+        },
+        {
+          "text": "Nothing",
+          "spoken": [
+            "nothing"
+          ],
+          "em": false,
+          "start": 310,
+          "end": 324
+        },
+        {
+          "text": "but",
+          "spoken": [
+            "but"
+          ],
+          "em": false,
+          "start": 326,
+          "end": 329
+        },
+        {
+          "text": "fog.",
+          "spoken": [
+            "fog"
+          ],
+          "em": false,
+          "start": 334,
+          "end": 348
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "start": 357,
+      "end": 505,
+      "words": [
+        {
+          "text": "So",
+          "spoken": [
+            "so"
+          ],
+          "em": false,
+          "start": 362,
+          "end": 365
+        },
+        {
+          "text": "she",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 367,
+          "end": 372
+        },
+        {
+          "text": "gets",
+          "spoken": [
+            "gets"
+          ],
+          "em": false,
+          "start": 376,
+          "end": 379
+        },
+        {
+          "text": "out.",
+          "spoken": [
+            "out"
+          ],
+          "em": false,
+          "start": 382,
+          "end": 391
+        },
+        {
+          "text": "She",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 406,
+          "end": 408
+        },
+        {
+          "text": "believed",
+          "spoken": [
+            "believed"
+          ],
+          "em": false,
+          "start": 410,
+          "end": 422
+        },
+        {
+          "text": "if",
+          "spoken": [
+            "if"
+          ],
+          "em": false,
+          "start": 425,
+          "end": 427
+        },
+        {
+          "text": "she'd",
+          "spoken": [
+            "shed"
+          ],
+          "em": false,
+          "start": 428,
+          "end": 437
+        },
+        {
+          "text": "seen",
+          "spoken": [
+            "seen"
+          ],
+          "em": false,
+          "start": 440,
+          "end": 444
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 445,
+          "end": 446
+        },
+        {
+          "text": "shore,",
+          "spoken": [
+            "shore"
+          ],
+          "em": false,
+          "start": 451,
+          "end": 468
+        },
+        {
+          "text": "she'd",
+          "spoken": [
+            "shed"
+          ],
+          "em": false,
+          "start": 470,
+          "end": 475
+        },
+        {
+          "text": "have",
+          "spoken": [
+            "have"
+          ],
+          "em": false,
+          "start": 476,
+          "end": 478
+        },
+        {
+          "text": "made",
+          "spoken": [
+            "made"
+          ],
+          "em": true,
+          "start": 480,
+          "end": 485
+        },
+        {
+          "text": "it.",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 487,
+          "end": 500
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "start": 505,
+      "end": 655,
+      "words": [
+        {
+          "text": "Two",
+          "spoken": [
+            "two"
+          ],
+          "em": false,
+          "start": 509,
+          "end": 511
+        },
+        {
+          "text": "months",
+          "spoken": [
+            "months"
+          ],
+          "em": false,
+          "start": 514,
+          "end": 521
+        },
+        {
+          "text": "later,",
+          "spoken": [
+            "later"
+          ],
+          "em": false,
+          "start": 523,
+          "end": 540
+        },
+        {
+          "text": "she",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 542,
+          "end": 547
+        },
+        {
+          "text": "went",
+          "spoken": [
+            "went"
+          ],
+          "em": false,
+          "start": 550,
+          "end": 552
+        },
+        {
+          "text": "back.",
+          "spoken": [
+            "back"
+          ],
+          "em": true,
+          "start": 554,
+          "end": 571
+        },
+        {
+          "text": "And",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 576,
+          "end": 578
+        },
+        {
+          "text": "became",
+          "spoken": [
+            "became"
+          ],
+          "em": false,
+          "start": 581,
+          "end": 590
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 592,
+          "end": 593
+        },
+        {
+          "text": "first",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 600,
+          "end": 607
+        },
+        {
+          "text": "woman",
+          "spoken": [
+            "woman"
+          ],
+          "em": false,
+          "start": 612,
+          "end": 619
+        },
+        {
+          "text": "across.",
+          "spoken": [
+            "across"
+          ],
+          "em": false,
+          "start": 622,
+          "end": 640
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 655,
+      "end": 822,
+      "words": [
+        {
+          "text": "Maybe",
+          "spoken": [
+            "maybe"
+          ],
+          "em": false,
+          "start": 660,
+          "end": 672
+        },
+        {
+          "text": "you're",
+          "spoken": [
+            "youre"
+          ],
+          "em": false,
+          "start": 674,
+          "end": 680
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 682,
+          "end": 684
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 686,
+          "end": 689
+        },
+        {
+          "text": "fog.",
+          "spoken": [
+            "fog"
+          ],
+          "em": false,
+          "start": 695,
+          "end": 701
+        },
+        {
+          "text": "You",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 715,
+          "end": 720
+        },
+        {
+          "text": "can't",
+          "spoken": [
+            "cant"
+          ],
+          "em": false,
+          "start": 722,
+          "end": 730
+        },
+        {
+          "text": "see",
+          "spoken": [
+            "see"
+          ],
+          "em": false,
+          "start": 732,
+          "end": 733
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 734,
+          "end": 737
+        },
+        {
+          "text": "shore.",
+          "spoken": [
+            "shore"
+          ],
+          "em": false,
+          "start": 749,
+          "end": 750
+        },
+        {
+          "text": "That",
+          "spoken": [
+            "that"
+          ],
+          "em": false,
+          "start": 767,
+          "end": 773
+        },
+        {
+          "text": "doesn't",
+          "spoken": [
+            "doesnt"
+          ],
+          "em": false,
+          "start": 778,
+          "end": 786
+        },
+        {
+          "text": "mean",
+          "spoken": [
+            "mean"
+          ],
+          "em": false,
+          "start": 790,
+          "end": 792
+        },
+        {
+          "text": "it's",
+          "spoken": [
+            "its"
+          ],
+          "em": false,
+          "start": 794,
+          "end": 799
+        },
+        {
+          "text": "far.",
+          "spoken": [
+            "far"
+          ],
+          "em": true,
+          "start": 809,
+          "end": 810
+        }
+      ]
+    },
+    {
+      "id": "send",
+      "start": 822,
+      "end": 954,
+      "words": [
+        {
+          "text": "Send",
+          "spoken": [
+            "send"
+          ],
+          "em": false,
+          "start": 827,
+          "end": 839
+        },
+        {
+          "text": "this",
+          "spoken": [
+            "this"
+          ],
+          "em": false,
+          "start": 842,
+          "end": 845
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 847,
+          "end": 850
+        },
+        {
+          "text": "someone",
+          "spoken": [
+            "someone"
+          ],
+          "em": false,
+          "start": 859,
+          "end": 860
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 862,
+          "end": 864
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 866,
+          "end": 869
+        },
+        {
+          "text": "fog.",
+          "spoken": [
+            "fog"
+          ],
+          "em": false,
+          "start": 871,
+          "end": 888
+        }
+      ]
+    }
+  ]
+}
