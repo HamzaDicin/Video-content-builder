@@ -1,0 +1,693 @@
+{
+  "fps": 30,
+  "audioSeconds": 29.23102,
+  "matched": 1,
+  "durationInFrames": 944,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 108,
+      "words": [
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "longest",
+          "spoken": [
+            "longest"
+          ],
+          "em": false,
+          "start": 5,
+          "end": 18
+        },
+        {
+          "text": "night",
+          "spoken": [
+            "night"
+          ],
+          "em": false,
+          "start": 19,
+          "end": 25
+        },
+        {
+          "text": "of",
+          "spoken": [
+            "of"
+          ],
+          "em": false,
+          "start": 26,
+          "end": 30
+        },
+        {
+          "text": "winter",
+          "spoken": [
+            "winter"
+          ],
+          "em": false,
+          "start": 31,
+          "end": 44
+        },
+        {
+          "text": "is",
+          "spoken": [
+            "is"
+          ],
+          "em": false,
+          "start": 46,
+          "end": 52
+        },
+        {
+          "text": "already",
+          "spoken": [
+            "already"
+          ],
+          "em": false,
+          "start": 55,
+          "end": 72
+        },
+        {
+          "text": "behind",
+          "spoken": [
+            "behind"
+          ],
+          "em": true,
+          "start": 74,
+          "end": 84
+        },
+        {
+          "text": "you.",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 86,
+          "end": 94
+        }
+      ]
+    },
+    {
+      "id": "bars",
+      "start": 108,
+      "end": 286,
+      "words": [
+        {
+          "text": "December",
+          "spoken": [
+            "december"
+          ],
+          "em": false,
+          "start": 113,
+          "end": 127
+        },
+        {
+          "text": "21st.",
+          "spoken": [
+            "twenty",
+            "first"
+          ],
+          "em": false,
+          "start": 130,
+          "end": 162
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 170,
+          "end": 173
+        },
+        {
+          "text": "light",
+          "spoken": [
+            "light"
+          ],
+          "em": false,
+          "start": 175,
+          "end": 180
+        },
+        {
+          "text": "has",
+          "spoken": [
+            "has"
+          ],
+          "em": false,
+          "start": 182,
+          "end": 185
+        },
+        {
+          "text": "been",
+          "spoken": [
+            "been"
+          ],
+          "em": false,
+          "start": 187,
+          "end": 190
+        },
+        {
+          "text": "coming",
+          "spoken": [
+            "coming"
+          ],
+          "em": false,
+          "start": 192,
+          "end": 199
+        },
+        {
+          "text": "back",
+          "spoken": [
+            "back"
+          ],
+          "em": false,
+          "start": 202,
+          "end": 209
+        },
+        {
+          "text": "since.",
+          "spoken": [
+            "since"
+          ],
+          "em": false,
+          "start": 211,
+          "end": 232
+        },
+        {
+          "text": "You",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 238,
+          "end": 242
+        },
+        {
+          "text": "just",
+          "spoken": [
+            "just"
+          ],
+          "em": false,
+          "start": 245,
+          "end": 247
+        },
+        {
+          "text": "can't",
+          "spoken": [
+            "cant"
+          ],
+          "em": false,
+          "start": 250,
+          "end": 254
+        },
+        {
+          "text": "feel",
+          "spoken": [
+            "feel"
+          ],
+          "em": true,
+          "start": 259,
+          "end": 264
+        },
+        {
+          "text": "it.",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 266,
+          "end": 281
+        }
+      ]
+    },
+    {
+      "id": "lines",
+      "start": 286,
+      "end": 527,
+      "words": [
+        {
+          "text": "In",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 290,
+          "end": 293
+        },
+        {
+          "text": "New",
+          "spoken": [
+            "new"
+          ],
+          "em": false,
+          "start": 295,
+          "end": 298
+        },
+        {
+          "text": "York,",
+          "spoken": [
+            "york"
+          ],
+          "em": false,
+          "start": 300,
+          "end": 319
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 322,
+          "end": 324
+        },
+        {
+          "text": "coldest",
+          "spoken": [
+            "coldest"
+          ],
+          "em": false,
+          "start": 326,
+          "end": 336
+        },
+        {
+          "text": "day",
+          "spoken": [
+            "day"
+          ],
+          "em": false,
+          "start": 338,
+          "end": 346
+        },
+        {
+          "text": "usually",
+          "spoken": [
+            "usually"
+          ],
+          "em": false,
+          "start": 348,
+          "end": 360
+        },
+        {
+          "text": "comes",
+          "spoken": [
+            "comes"
+          ],
+          "em": false,
+          "start": 364,
+          "end": 367
+        },
+        {
+          "text": "around",
+          "spoken": [
+            "around"
+          ],
+          "em": false,
+          "start": 370,
+          "end": 379
+        },
+        {
+          "text": "January",
+          "spoken": [
+            "january"
+          ],
+          "em": false,
+          "start": 382,
+          "end": 394
+        },
+        {
+          "text": "24th.",
+          "spoken": [
+            "twenty",
+            "fourth"
+          ],
+          "em": false,
+          "start": 398,
+          "end": 421
+        },
+        {
+          "text": "By",
+          "spoken": [
+            "by"
+          ],
+          "em": false,
+          "start": 438,
+          "end": 442
+        },
+        {
+          "text": "then,",
+          "spoken": [
+            "then"
+          ],
+          "em": false,
+          "start": 450,
+          "end": 459
+        },
+        {
+          "text": "there's",
+          "spoken": [
+            "theres"
+          ],
+          "em": false,
+          "start": 460,
+          "end": 468
+        },
+        {
+          "text": "half",
+          "spoken": [
+            "half"
+          ],
+          "em": false,
+          "start": 472,
+          "end": 475
+        },
+        {
+          "text": "an",
+          "spoken": [
+            "an"
+          ],
+          "em": false,
+          "start": 476,
+          "end": 478
+        },
+        {
+          "text": "hour",
+          "spoken": [
+            "hour"
+          ],
+          "em": false,
+          "start": 480,
+          "end": 487
+        },
+        {
+          "text": "more",
+          "spoken": [
+            "more"
+          ],
+          "em": true,
+          "start": 490,
+          "end": 492
+        },
+        {
+          "text": "daylight.",
+          "spoken": [
+            "daylight"
+          ],
+          "em": false,
+          "start": 494,
+          "end": 526
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 527,
+      "end": 800,
+      "words": [
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 527,
+          "end": 528
+        },
+        {
+          "text": "light",
+          "spoken": [
+            "light"
+          ],
+          "em": false,
+          "start": 530,
+          "end": 538
+        },
+        {
+          "text": "turned",
+          "spoken": [
+            "turned"
+          ],
+          "em": false,
+          "start": 544,
+          "end": 550
+        },
+        {
+          "text": "first.",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 557,
+          "end": 564
+        },
+        {
+          "text": "So",
+          "spoken": [
+            "so"
+          ],
+          "em": false,
+          "start": 577,
+          "end": 588
+        },
+        {
+          "text": "if",
+          "spoken": [
+            "if"
+          ],
+          "em": false,
+          "start": 589,
+          "end": 590
+        },
+        {
+          "text": "it",
+          "spoken": [
+            "it"
+          ],
+          "em": false,
+          "start": 593,
+          "end": 598
+        },
+        {
+          "text": "still",
+          "spoken": [
+            "still"
+          ],
+          "em": false,
+          "start": 602,
+          "end": 607
+        },
+        {
+          "text": "feels",
+          "spoken": [
+            "feels"
+          ],
+          "em": false,
+          "start": 608,
+          "end": 617
+        },
+        {
+          "text": "cold,",
+          "spoken": [
+            "cold"
+          ],
+          "em": false,
+          "start": 619,
+          "end": 638
+        },
+        {
+          "text": "that",
+          "spoken": [
+            "that"
+          ],
+          "em": false,
+          "start": 641,
+          "end": 646
+        },
+        {
+          "text": "doesn't",
+          "spoken": [
+            "doesnt"
+          ],
+          "em": false,
+          "start": 648,
+          "end": 655
+        },
+        {
+          "text": "prove",
+          "spoken": [
+            "prove"
+          ],
+          "em": false,
+          "start": 660,
+          "end": 665
+        },
+        {
+          "text": "nothing's",
+          "spoken": [
+            "nothings"
+          ],
+          "em": false,
+          "start": 667,
+          "end": 679
+        },
+        {
+          "text": "changing.",
+          "spoken": [
+            "changing"
+          ],
+          "em": false,
+          "start": 686,
+          "end": 708
+        },
+        {
+          "text": "Sometimes",
+          "spoken": [
+            "sometimes"
+          ],
+          "em": false,
+          "start": 710,
+          "end": 727
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 730,
+          "end": 732
+        },
+        {
+          "text": "turn",
+          "spoken": [
+            "turn"
+          ],
+          "em": false,
+          "start": 734,
+          "end": 744
+        },
+        {
+          "text": "comes",
+          "spoken": [
+            "comes"
+          ],
+          "em": false,
+          "start": 749,
+          "end": 754
+        },
+        {
+          "text": "before",
+          "spoken": [
+            "before"
+          ],
+          "em": true,
+          "start": 756,
+          "end": 766
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 768,
+          "end": 770
+        },
+        {
+          "text": "feeling.",
+          "spoken": [
+            "feeling"
+          ],
+          "em": false,
+          "start": 773,
+          "end": 782
+        }
+      ]
+    },
+    {
+      "id": "send",
+      "start": 800,
+      "end": 944,
+      "words": [
+        {
+          "text": "Send",
+          "spoken": [
+            "send"
+          ],
+          "em": false,
+          "start": 805,
+          "end": 814
+        },
+        {
+          "text": "this",
+          "spoken": [
+            "this"
+          ],
+          "em": false,
+          "start": 818,
+          "end": 821
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 823,
+          "end": 829
+        },
+        {
+          "text": "someone",
+          "spoken": [
+            "someone"
+          ],
+          "em": false,
+          "start": 835,
+          "end": 839
+        },
+        {
+          "text": "having",
+          "spoken": [
+            "having"
+          ],
+          "em": false,
+          "start": 842,
+          "end": 845
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 847,
+          "end": 850
+        },
+        {
+          "text": "hard",
+          "spoken": [
+            "hard"
+          ],
+          "em": false,
+          "start": 857,
+          "end": 859
+        },
+        {
+          "text": "winter.",
+          "spoken": [
+            "winter"
+          ],
+          "em": true,
+          "start": 871,
+          "end": 878
+        }
+      ]
+    }
+  ]
+}

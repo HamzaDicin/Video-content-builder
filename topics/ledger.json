@@ -75,7 +75,9 @@
     "topic": "The longest night of winter was December 21 and the light has been returning since, yet New York's coldest day usually comes around January 24: things can already be turning while they still feel worse",
     "hook": "The longest night of winter is already behind you.",
     "example": "New York's daylight against its cold: about 35 minutes more light by January 24, on average the coldest day",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "midnight",
+    "seconds": 31
   },
   {
     "date": "2026-12-28",
@@ -83,6 +85,8 @@
     "topic": "Before something hard, swap \"I\" for your own name in your head: in one study, people who did this before a surprise speech were rated as performing better and felt less shame afterward than people who said \"I\"",
     "hook": "Say your own name. In your head. Right now.",
     "example": "Kross et al. 2014 speech study: five minutes to prepare, own name and \"you\" versus \"I\"; blank name tag",
-    "status": "briefed"
+    "status": "rendered",
+    "substyle": "midnight",
+    "seconds": 34
   }
 ]

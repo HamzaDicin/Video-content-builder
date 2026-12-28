@@ -1,0 +1,12 @@
+{
+  "slug": "longest-night-behind-you",
+  "title": "Winter's Longest Night Is Already Behind You",
+  "substyle": "midnight",
+  "scenes": [
+    { "id": "hook", "say": "The longest night of winter is already *behind* you." },
+    { "id": "bars", "say": "December {21st|twenty-first}. The light has been coming back since. You just can't *feel* it." },
+    { "id": "lines", "say": "In New York, the coldest day usually comes around January {24th|twenty-fourth}. By then, there's half an hour *more* daylight." },
+    { "id": "payoff", "say": "The light turned first. So if it still feels cold, that doesn't prove nothing's changing. Sometimes the turn comes *before* the feeling." },
+    { "id": "send", "say": "Send this to someone having a hard *winter*." }
+  ]
+}

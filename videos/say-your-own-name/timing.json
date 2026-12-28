@@ -1,0 +1,689 @@
+{
+  "fps": 30,
+  "audioSeconds": 31.555918,
+  "matched": 1,
+  "durationInFrames": 1014,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 149,
+      "words": [
+        {
+          "text": "Say",
+          "spoken": [
+            "say"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 7
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 11,
+          "end": 14
+        },
+        {
+          "text": "own",
+          "spoken": [
+            "own"
+          ],
+          "em": false,
+          "start": 17,
+          "end": 22
+        },
+        {
+          "text": "name.",
+          "spoken": [
+            "name"
+          ],
+          "em": false,
+          "start": 24,
+          "end": 36
+        },
+        {
+          "text": "In",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 48,
+          "end": 50
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 53,
+          "end": 55
+        },
+        {
+          "text": "head.",
+          "spoken": [
+            "head"
+          ],
+          "em": false,
+          "start": 58,
+          "end": 67
+        },
+        {
+          "text": "Right",
+          "spoken": [
+            "right"
+          ],
+          "em": false,
+          "start": 82,
+          "end": 86
+        },
+        {
+          "text": "now.",
+          "spoken": [
+            "now"
+          ],
+          "em": false,
+          "start": 89,
+          "end": 98
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "start": 149,
+      "end": 314,
+      "words": [
+        {
+          "text": "Scared",
+          "spoken": [
+            "scared"
+          ],
+          "em": false,
+          "start": 154,
+          "end": 163
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 164,
+          "end": 166
+        },
+        {
+          "text": "start?",
+          "spoken": [
+            "start"
+          ],
+          "em": false,
+          "start": 168,
+          "end": 188
+        },
+        {
+          "text": "Drop",
+          "spoken": [
+            "drop"
+          ],
+          "em": false,
+          "start": 197,
+          "end": 206
+        },
+        {
+          "text": "\"I",
+          "spoken": [
+            "i"
+          ],
+          "em": false,
+          "start": 214,
+          "end": 218
+        },
+        {
+          "text": "can't",
+          "spoken": [
+            "cant"
+          ],
+          "em": false,
+          "start": 221,
+          "end": 230
+        },
+        {
+          "text": "do",
+          "spoken": [
+            "do"
+          ],
+          "em": false,
+          "start": 233,
+          "end": 235
+        },
+        {
+          "text": "this.\"",
+          "spoken": [
+            "this"
+          ],
+          "em": false,
+          "start": 238,
+          "end": 256
+        },
+        {
+          "text": "Use",
+          "spoken": [
+            "use"
+          ],
+          "em": false,
+          "start": 264,
+          "end": 271
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 274,
+          "end": 276
+        },
+        {
+          "text": "name.",
+          "spoken": [
+            "name"
+          ],
+          "em": true,
+          "start": 281,
+          "end": 306
+        }
+      ]
+    },
+    {
+      "id": "study",
+      "start": 314,
+      "end": 588,
+      "words": [
+        {
+          "text": "In",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 319,
+          "end": 322
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 324,
+          "end": 329
+        },
+        {
+          "text": "study,",
+          "spoken": [
+            "study"
+          ],
+          "em": false,
+          "start": 331,
+          "end": 348
+        },
+        {
+          "text": "people",
+          "spoken": [
+            "people"
+          ],
+          "em": false,
+          "start": 353,
+          "end": 358
+        },
+        {
+          "text": "had",
+          "spoken": [
+            "had"
+          ],
+          "em": false,
+          "start": 360,
+          "end": 367
+        },
+        {
+          "text": "5",
+          "spoken": [
+            "five"
+          ],
+          "em": false,
+          "start": 370,
+          "end": 377
+        },
+        {
+          "text": "minutes",
+          "spoken": [
+            "minutes"
+          ],
+          "em": false,
+          "start": 379,
+          "end": 389
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 391,
+          "end": 394
+        },
+        {
+          "text": "prepare",
+          "spoken": [
+            "prepare"
+          ],
+          "em": false,
+          "start": 396,
+          "end": 406
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 407,
+          "end": 408
+        },
+        {
+          "text": "speech.",
+          "spoken": [
+            "speech"
+          ],
+          "em": false,
+          "start": 415,
+          "end": 425
+        },
+        {
+          "text": "Some",
+          "spoken": [
+            "some"
+          ],
+          "em": false,
+          "start": 439,
+          "end": 446
+        },
+        {
+          "text": "called",
+          "spoken": [
+            "called"
+          ],
+          "em": false,
+          "start": 449,
+          "end": 456
+        },
+        {
+          "text": "themselves",
+          "spoken": [
+            "themselves"
+          ],
+          "em": false,
+          "start": 458,
+          "end": 475
+        },
+        {
+          "text": "\"I.\"",
+          "spoken": [
+            "i"
+          ],
+          "em": false,
+          "start": 480,
+          "end": 494
+        },
+        {
+          "text": "Others,",
+          "spoken": [
+            "others"
+          ],
+          "em": false,
+          "start": 509,
+          "end": 523
+        },
+        {
+          "text": "their",
+          "spoken": [
+            "their"
+          ],
+          "em": false,
+          "start": 528,
+          "end": 533
+        },
+        {
+          "text": "own",
+          "spoken": [
+            "own"
+          ],
+          "em": false,
+          "start": 535,
+          "end": 538
+        },
+        {
+          "text": "name",
+          "spoken": [
+            "name"
+          ],
+          "em": false,
+          "start": 540,
+          "end": 550
+        },
+        {
+          "text": "and",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 554,
+          "end": 562
+        },
+        {
+          "text": "\"you.\"",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 566,
+          "end": 577
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "start": 588,
+      "end": 715,
+      "words": [
+        {
+          "text": "Judges",
+          "spoken": [
+            "judges"
+          ],
+          "em": false,
+          "start": 593,
+          "end": 607
+        },
+        {
+          "text": "rated",
+          "spoken": [
+            "rated"
+          ],
+          "em": false,
+          "start": 610,
+          "end": 619
+        },
+        {
+          "text": "them",
+          "spoken": [
+            "them"
+          ],
+          "em": false,
+          "start": 622,
+          "end": 624
+        },
+        {
+          "text": "higher.",
+          "spoken": [
+            "higher"
+          ],
+          "em": false,
+          "start": 626,
+          "end": 646
+        },
+        {
+          "text": "And",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 653,
+          "end": 662
+        },
+        {
+          "text": "they",
+          "spoken": [
+            "they"
+          ],
+          "em": false,
+          "start": 667,
+          "end": 670
+        },
+        {
+          "text": "felt",
+          "spoken": [
+            "felt"
+          ],
+          "em": false,
+          "start": 672,
+          "end": 679
+        },
+        {
+          "text": "less",
+          "spoken": [
+            "less"
+          ],
+          "em": false,
+          "start": 683,
+          "end": 686
+        },
+        {
+          "text": "shame.",
+          "spoken": [
+            "shame"
+          ],
+          "em": true,
+          "start": 689,
+          "end": 710
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 715,
+      "end": 851,
+      "words": [
+        {
+          "text": "That's",
+          "spoken": [
+            "thats"
+          ],
+          "em": false,
+          "start": 720,
+          "end": 726
+        },
+        {
+          "text": "how",
+          "spoken": [
+            "how"
+          ],
+          "em": false,
+          "start": 728,
+          "end": 730
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 732,
+          "end": 734
+        },
+        {
+          "text": "friend",
+          "spoken": [
+            "friend"
+          ],
+          "em": true,
+          "start": 738,
+          "end": 742
+        },
+        {
+          "text": "talks.",
+          "spoken": [
+            "talks"
+          ],
+          "em": false,
+          "start": 744,
+          "end": 758
+        },
+        {
+          "text": "\"Maya,",
+          "spoken": [
+            "maya"
+          ],
+          "em": false,
+          "start": 773,
+          "end": 787
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 797,
+          "end": 802
+        },
+        {
+          "text": "can",
+          "spoken": [
+            "can"
+          ],
+          "em": false,
+          "start": 804,
+          "end": 806
+        },
+        {
+          "text": "take",
+          "spoken": [
+            "take"
+          ],
+          "em": false,
+          "start": 809,
+          "end": 811
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 814,
+          "end": 815
+        },
+        {
+          "text": "first",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 816,
+          "end": 823
+        },
+        {
+          "text": "step.\"",
+          "spoken": [
+            "step"
+          ],
+          "em": false,
+          "start": 828,
+          "end": 834
+        }
+      ]
+    },
+    {
+      "id": "send",
+      "start": 851,
+      "end": 1014,
+      "words": [
+        {
+          "text": "Send",
+          "spoken": [
+            "send"
+          ],
+          "em": false,
+          "start": 856,
+          "end": 868
+        },
+        {
+          "text": "this",
+          "spoken": [
+            "this"
+          ],
+          "em": false,
+          "start": 871,
+          "end": 872
+        },
+        {
+          "text": "to",
+          "spoken": [
+            "to"
+          ],
+          "em": false,
+          "start": 874,
+          "end": 876
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 878,
+          "end": 884
+        },
+        {
+          "text": "friend.",
+          "spoken": [
+            "friend"
+          ],
+          "em": false,
+          "start": 890,
+          "end": 892
+        },
+        {
+          "text": "Put",
+          "spoken": [
+            "put"
+          ],
+          "em": false,
+          "start": 905,
+          "end": 913
+        },
+        {
+          "text": "their",
+          "spoken": [
+            "their"
+          ],
+          "em": false,
+          "start": 917,
+          "end": 919
+        },
+        {
+          "text": "name",
+          "spoken": [
+            "name"
+          ],
+          "em": false,
+          "start": 924,
+          "end": 929
+        },
+        {
+          "text": "first.",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 941,
+          "end": 948
+        }
+      ]
+    }
+  ]
+}

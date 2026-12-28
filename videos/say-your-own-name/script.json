@@ -1,0 +1,13 @@
+{
+  "slug": "say-your-own-name",
+  "title": "Scared to Start? Say Your Own Name in Your Head",
+  "substyle": "midnight",
+  "scenes": [
+    { "id": "hook", "say": "Say your own name. In your head. Right now. [long pause]", "captions": false },
+    { "id": "switch", "say": "Scared to start? Drop \"I can't do this.\" Use your *name*." },
+    { "id": "study", "say": "In one study, people had {5|five} minutes to prepare a speech. Some called themselves \"I.\" Others, their own name and \"you.\"" },
+    { "id": "result", "say": "Judges rated them higher. And they felt less *shame*." },
+    { "id": "payoff", "say": "That's how a *friend* talks. \"Maya, you can take the first step.\"" },
+    { "id": "send", "say": "Send this to a friend. Put their name first." }
+  ]
+}
