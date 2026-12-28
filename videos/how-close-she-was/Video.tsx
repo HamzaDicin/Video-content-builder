@@ -123,7 +123,7 @@ const Swell: FC<{ y0: number; y1: number; seed: string }> = ({ y0, y1, seed }) =
 const SKIN = '#D9A27C', SKIN_D = '#9C6B52', CAP = '#FBF6EA', SUIT = '#0B1120';
 const HookShot: FC = () => {
   const f = useCurrentFrame();
-  const idea = cue('hook', 'idea'), no = cue('hook', 'no');
+  const idea = cue('hook', 'shore') + 24, no = cue('hook', 'shore') + 16; // the fog closes just after "shore"
   const close = ramp(f, no - 6, 34, SOFT), sink = ramp(f, no - 8, start.fog - no + 10, SOFT);
   const SX = 420, SY = 1172 + 5 * Math.sin(f / 12), tread = Math.sin(f / 6);
   return (
@@ -450,7 +450,7 @@ const SHADOW = { filter: 'drop-shadow(0 5px 16px rgba(5,8,15,.6))' } as const;
 
 const Hook = () => {
   const { at, frame } = useScene();
-  const out = 1 - ramp(frame, at('no') + 2, 12);
+  const out = 1 - ramp(frame, at('shore') + 18, 12);
   return (
     <AbsoluteFill style={{ opacity: out }}>
       <Stage align="top"><Headline size={160} lines={[['She quit', -30], ['*this close.*', -30]]} style={SHADOW} /></Stage>

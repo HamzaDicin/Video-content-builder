@@ -1,9 +1,9 @@
 {
   "slug": "how-close-she-was",
-  "title": "She Had No Idea How Close She Was",
+  "title": "She Couldn't See How Close She Was",
   "substyle": "midnight",
   "scenes": [
-    { "id": "hook", "say": "She quit less than a mile from shore. She had no *idea*." },
+    { "id": "hook", "say": "She quit less than a mile from shore." },
     { "id": "fog", "say": "Florence Chadwick is swimming the Catalina Channel. Cold. Exhausted. Nothing but fog." },
     { "id": "stop", "say": "So she gets out. She believed if she'd seen the shore, she'd have *made* it." },
     { "id": "back", "say": "Two months later, she went *back*. And became the first woman across." },

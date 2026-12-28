@@ -1,13 +1,13 @@
 {
   "fps": 30,
-  "audioSeconds": 29.570612,
+  "audioSeconds": 28.107755,
   "matched": 1,
-  "durationInFrames": 954,
+  "durationInFrames": 910,
   "scenes": [
     {
       "id": "hook",
       "start": 0,
-      "end": 139,
+      "end": 96,
       "words": [
         {
           "text": "She",
@@ -80,49 +80,13 @@
           "em": false,
           "start": 55,
           "end": 70
-        },
-        {
-          "text": "She",
-          "spoken": [
-            "she"
-          ],
-          "em": false,
-          "start": 84,
-          "end": 89
-        },
-        {
-          "text": "had",
-          "spoken": [
-            "had"
-          ],
-          "em": false,
-          "start": 91,
-          "end": 96
-        },
-        {
-          "text": "no",
-          "spoken": [
-            "no"
-          ],
-          "em": false,
-          "start": 101,
-          "end": 106
-        },
-        {
-          "text": "idea.",
-          "spoken": [
-            "idea"
-          ],
-          "em": true,
-          "start": 108,
-          "end": 125
         }
       ]
     },
     {
       "id": "fog",
-      "start": 139,
-      "end": 357,
+      "start": 96,
+      "end": 314,
       "words": [
         {
           "text": "Florence",
@@ -130,8 +94,8 @@
             "florence"
           ],
           "em": false,
-          "start": 144,
-          "end": 156
+          "start": 101,
+          "end": 113
         },
         {
           "text": "Chadwick",
@@ -139,8 +103,8 @@
             "chadwick"
           ],
           "em": false,
-          "start": 158,
-          "end": 173
+          "start": 115,
+          "end": 129
         },
         {
           "text": "is",
@@ -148,8 +112,8 @@
             "is"
           ],
           "em": false,
-          "start": 175,
-          "end": 178
+          "start": 132,
+          "end": 134
         },
         {
           "text": "swimming",
@@ -157,8 +121,8 @@
             "swimming"
           ],
           "em": false,
-          "start": 180,
-          "end": 190
+          "start": 137,
+          "end": 146
         },
         {
           "text": "the",
@@ -166,8 +130,8 @@
             "the"
           ],
           "em": false,
-          "start": 192,
-          "end": 194
+          "start": 149,
+          "end": 151
         },
         {
           "text": "Catalina",
@@ -175,8 +139,8 @@
             "catalina"
           ],
           "em": false,
-          "start": 197,
-          "end": 211
+          "start": 153,
+          "end": 168
         },
         {
           "text": "Channel.",
@@ -184,8 +148,8 @@
             "channel"
           ],
           "em": false,
-          "start": 214,
-          "end": 228
+          "start": 170,
+          "end": 185
         },
         {
           "text": "Cold.",
@@ -193,8 +157,8 @@
             "cold"
           ],
           "em": false,
-          "start": 242,
-          "end": 259
+          "start": 199,
+          "end": 216
         },
         {
           "text": "Exhausted.",
@@ -202,8 +166,8 @@
             "exhausted"
           ],
           "em": false,
-          "start": 271,
-          "end": 295
+          "start": 228,
+          "end": 252
         },
         {
           "text": "Nothing",
@@ -211,8 +175,8 @@
             "nothing"
           ],
           "em": false,
-          "start": 310,
-          "end": 324
+          "start": 267,
+          "end": 281
         },
         {
           "text": "but",
@@ -220,8 +184,8 @@
             "but"
           ],
           "em": false,
-          "start": 326,
-          "end": 329
+          "start": 283,
+          "end": 285
         },
         {
           "text": "fog.",
@@ -229,15 +193,15 @@
             "fog"
           ],
           "em": false,
-          "start": 334,
-          "end": 348
+          "start": 290,
+          "end": 305
         }
       ]
     },
     {
       "id": "stop",
-      "start": 357,
-      "end": 505,
+      "start": 314,
+      "end": 461,
       "words": [
         {
           "text": "So",
@@ -245,8 +209,8 @@
             "so"
           ],
           "em": false,
-          "start": 362,
-          "end": 365
+          "start": 319,
+          "end": 321
         },
         {
           "text": "she",
@@ -254,8 +218,8 @@
             "she"
           ],
           "em": false,
-          "start": 367,
-          "end": 372
+          "start": 324,
+          "end": 329
         },
         {
           "text": "gets",
@@ -263,8 +227,8 @@
             "gets"
           ],
           "em": false,
-          "start": 376,
-          "end": 379
+          "start": 332,
+          "end": 336
         },
         {
           "text": "out.",
@@ -272,8 +236,8 @@
             "out"
           ],
           "em": false,
-          "start": 382,
-          "end": 391
+          "start": 338,
+          "end": 348
         },
         {
           "text": "She",
@@ -281,8 +245,8 @@
             "she"
           ],
           "em": false,
-          "start": 406,
-          "end": 408
+          "start": 362,
+          "end": 365
         },
         {
           "text": "believed",
@@ -290,8 +254,8 @@
             "believed"
           ],
           "em": false,
-          "start": 410,
-          "end": 422
+          "start": 367,
+          "end": 379
         },
         {
           "text": "if",
@@ -299,8 +263,8 @@
             "if"
           ],
           "em": false,
-          "start": 425,
-          "end": 427
+          "start": 381,
+          "end": 384
         },
         {
           "text": "she'd",
@@ -308,8 +272,8 @@
             "shed"
           ],
           "em": false,
-          "start": 428,
-          "end": 437
+          "start": 385,
+          "end": 393
         },
         {
           "text": "seen",
@@ -317,8 +281,8 @@
             "seen"
           ],
           "em": false,
-          "start": 440,
-          "end": 444
+          "start": 397,
+          "end": 401
         },
         {
           "text": "the",
@@ -326,8 +290,8 @@
             "the"
           ],
           "em": false,
-          "start": 445,
-          "end": 446
+          "start": 402,
+          "end": 403
         },
         {
           "text": "shore,",
@@ -335,8 +299,8 @@
             "shore"
           ],
           "em": false,
-          "start": 451,
-          "end": 468
+          "start": 408,
+          "end": 425
         },
         {
           "text": "she'd",
@@ -344,8 +308,8 @@
             "shed"
           ],
           "em": false,
-          "start": 470,
-          "end": 475
+          "start": 427,
+          "end": 432
         },
         {
           "text": "have",
@@ -353,8 +317,8 @@
             "have"
           ],
           "em": false,
-          "start": 476,
-          "end": 478
+          "start": 433,
+          "end": 434
         },
         {
           "text": "made",
@@ -362,8 +326,8 @@
             "made"
           ],
           "em": true,
-          "start": 480,
-          "end": 485
+          "start": 437,
+          "end": 441
         },
         {
           "text": "it.",
@@ -371,15 +335,15 @@
             "it"
           ],
           "em": false,
-          "start": 487,
-          "end": 500
+          "start": 444,
+          "end": 457
         }
       ]
     },
     {
       "id": "back",
-      "start": 505,
-      "end": 655,
+      "start": 461,
+      "end": 611,
       "words": [
         {
           "text": "Two",
@@ -387,8 +351,8 @@
             "two"
           ],
           "em": false,
-          "start": 509,
-          "end": 511
+          "start": 465,
+          "end": 468
         },
         {
           "text": "months",
@@ -396,8 +360,8 @@
             "months"
           ],
           "em": false,
-          "start": 514,
-          "end": 521
+          "start": 470,
+          "end": 477
         },
         {
           "text": "later,",
@@ -405,8 +369,8 @@
             "later"
           ],
           "em": false,
-          "start": 523,
-          "end": 540
+          "start": 480,
+          "end": 497
         },
         {
           "text": "she",
@@ -414,8 +378,8 @@
             "she"
           ],
           "em": false,
-          "start": 542,
-          "end": 547
+          "start": 499,
+          "end": 504
         },
         {
           "text": "went",
@@ -423,8 +387,8 @@
             "went"
           ],
           "em": false,
-          "start": 550,
-          "end": 552
+          "start": 506,
+          "end": 509
         },
         {
           "text": "back.",
@@ -432,8 +396,8 @@
             "back"
           ],
           "em": true,
-          "start": 554,
-          "end": 571
+          "start": 511,
+          "end": 528
         },
         {
           "text": "And",
@@ -441,8 +405,8 @@
             "and"
           ],
           "em": false,
-          "start": 576,
-          "end": 578
+          "start": 533,
+          "end": 535
         },
         {
           "text": "became",
@@ -450,8 +414,8 @@
             "became"
           ],
           "em": false,
-          "start": 581,
-          "end": 590
+          "start": 537,
+          "end": 547
         },
         {
           "text": "the",
@@ -459,8 +423,8 @@
             "the"
           ],
           "em": false,
-          "start": 592,
-          "end": 593
+          "start": 548,
+          "end": 549
         },
         {
           "text": "first",
@@ -468,8 +432,8 @@
             "first"
           ],
           "em": false,
-          "start": 600,
-          "end": 607
+          "start": 557,
+          "end": 564
         },
         {
           "text": "woman",
@@ -477,8 +441,8 @@
             "woman"
           ],
           "em": false,
-          "start": 612,
-          "end": 619
+          "start": 569,
+          "end": 576
         },
         {
           "text": "across.",
@@ -486,15 +450,15 @@
             "across"
           ],
           "em": false,
-          "start": 622,
-          "end": 640
+          "start": 578,
+          "end": 596
         }
       ]
     },
     {
       "id": "payoff",
-      "start": 655,
-      "end": 822,
+      "start": 611,
+      "end": 778,
       "words": [
         {
           "text": "Maybe",
@@ -502,8 +466,8 @@
             "maybe"
           ],
           "em": false,
-          "start": 660,
-          "end": 672
+          "start": 616,
+          "end": 629
         },
         {
           "text": "you're",
@@ -511,8 +475,8 @@
             "youre"
           ],
           "em": false,
-          "start": 674,
-          "end": 680
+          "start": 631,
+          "end": 637
         },
         {
           "text": "in",
@@ -520,8 +484,8 @@
             "in"
           ],
           "em": false,
-          "start": 682,
-          "end": 684
+          "start": 638,
+          "end": 641
         },
         {
           "text": "the",
@@ -529,8 +493,8 @@
             "the"
           ],
           "em": false,
-          "start": 686,
-          "end": 689
+          "start": 643,
+          "end": 645
         },
         {
           "text": "fog.",
@@ -538,8 +502,8 @@
             "fog"
           ],
           "em": false,
-          "start": 695,
-          "end": 701
+          "start": 651,
+          "end": 657
         },
         {
           "text": "You",
@@ -547,8 +511,8 @@
             "you"
           ],
           "em": false,
-          "start": 715,
-          "end": 720
+          "start": 671,
+          "end": 677
         },
         {
           "text": "can't",
@@ -556,8 +520,8 @@
             "cant"
           ],
           "em": false,
-          "start": 722,
-          "end": 730
+          "start": 679,
+          "end": 686
         },
         {
           "text": "see",
@@ -565,8 +529,8 @@
             "see"
           ],
           "em": false,
-          "start": 732,
-          "end": 733
+          "start": 689,
+          "end": 690
         },
         {
           "text": "the",
@@ -574,8 +538,8 @@
             "the"
           ],
           "em": false,
-          "start": 734,
-          "end": 737
+          "start": 691,
+          "end": 693
         },
         {
           "text": "shore.",
@@ -583,8 +547,8 @@
             "shore"
           ],
           "em": false,
-          "start": 749,
-          "end": 750
+          "start": 705,
+          "end": 707
         },
         {
           "text": "That",
@@ -592,8 +556,8 @@
             "that"
           ],
           "em": false,
-          "start": 767,
-          "end": 773
+          "start": 723,
+          "end": 729
         },
         {
           "text": "doesn't",
@@ -601,8 +565,8 @@
             "doesnt"
           ],
           "em": false,
-          "start": 778,
-          "end": 786
+          "start": 734,
+          "end": 743
         },
         {
           "text": "mean",
@@ -610,8 +574,8 @@
             "mean"
           ],
           "em": false,
-          "start": 790,
-          "end": 792
+          "start": 746,
+          "end": 749
         },
         {
           "text": "it's",
@@ -619,8 +583,8 @@
             "its"
           ],
           "em": false,
-          "start": 794,
-          "end": 799
+          "start": 751,
+          "end": 756
         },
         {
           "text": "far.",
@@ -628,15 +592,15 @@
             "far"
           ],
           "em": true,
-          "start": 809,
-          "end": 810
+          "start": 765,
+          "end": 767
         }
       ]
     },
     {
       "id": "send",
-      "start": 822,
-      "end": 954,
+      "start": 778,
+      "end": 910,
       "words": [
         {
           "text": "Send",
@@ -644,8 +608,8 @@
             "send"
           ],
           "em": false,
-          "start": 827,
-          "end": 839
+          "start": 783,
+          "end": 795
         },
         {
           "text": "this",
@@ -653,8 +617,8 @@
             "this"
           ],
           "em": false,
-          "start": 842,
-          "end": 845
+          "start": 799,
+          "end": 801
         },
         {
           "text": "to",
@@ -662,8 +626,8 @@
             "to"
           ],
           "em": false,
-          "start": 847,
-          "end": 850
+          "start": 804,
+          "end": 806
         },
         {
           "text": "someone",
@@ -671,8 +635,8 @@
             "someone"
           ],
           "em": false,
-          "start": 859,
-          "end": 860
+          "start": 816,
+          "end": 817
         },
         {
           "text": "in",
@@ -680,8 +644,8 @@
             "in"
           ],
           "em": false,
-          "start": 862,
-          "end": 864
+          "start": 818,
+          "end": 821
         },
         {
           "text": "the",
@@ -689,8 +653,8 @@
             "the"
           ],
           "em": false,
-          "start": 866,
-          "end": 869
+          "start": 823,
+          "end": 825
         },
         {
           "text": "fog.",
@@ -698,8 +662,8 @@
             "fog"
           ],
           "em": false,
-          "start": 871,
-          "end": 888
+          "start": 828,
+          "end": 845
         }
       ]
     }

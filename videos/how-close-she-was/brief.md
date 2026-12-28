@@ -1,4 +1,4 @@
-# She Had No Idea How Close She Was
+# She Couldn't See How Close She Was
 
 **Topic:** In July 1952 Florence Chadwick gave up her Catalina Channel swim less than a mile from shore, with only fog in front of her; two months later she went back and finished, because not seeing the finish does not mean it is far away.
 **Viewer:** Someone tired, at the end of December, who has worked at something for months, sees no result, and is quietly deciding to stop.
@@ -25,7 +25,7 @@ Checked 27 December 2026. The story is well documented, but evidence of demand i
 
 ## Beats
 
-1. **Hook.** She quit less than a mile from the finish. And she had no idea. *See, from the first frame:* a view from above. A tiny swimmer stopped in dark water, a bright shore very close, and a wall of fog between them. A short gap marker reads "less than 1 mile".
+1. **Hook.** She quit less than a mile from the finish. *See, from the first frame:* a view from above. A tiny swimmer stopped in dark water, a bright shore very close, and a wall of fog between them. A short gap marker reads "less than 1 mile".
 2. **Inside the fog.** 1952. Florence Chadwick is swimming from Catalina Island to California. Around fifteen hours in, she is cold and exhausted, and all she can see is fog. *See:* drop to water level. The shore vanishes, the screen turns grey, and an hour counter climbs to 15.
 3. **She stops.** So she gets out. Later she said that if she could have seen the shore, she thought she would have made it. *See:* the fog slides aside and the shoreline is right there. Hold one beat in silence.
 4. **She goes back.** Two months later she got back in the water. And she made it: the first woman to swim the Catalina Channel. *See:* a new line crosses the same map, passes the mark where the first one stopped, and touches land.
