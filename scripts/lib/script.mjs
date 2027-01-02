@@ -3,7 +3,7 @@
 // `say` syntax inside script.json:
 //   {$25|twenty-five dollars}  captions show "$25", the voice says the words
 //   *word*                     emphasis: captions set it in the gold serif
-//   [pause] [whispering]       ElevenLabs audio tag: spoken direction, never captioned
+//   [pause]                    a longer silence, never captioned (ElevenLabs takes other tags too)
 
 export const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[^\p{L}\p{N}]/gu, '');
 const splitWords = (s) => s.split(/[\s\-–—]+/).map(norm).filter(Boolean);

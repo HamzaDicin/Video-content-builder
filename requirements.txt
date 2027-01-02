@@ -1,0 +1,2 @@
+# The free narrator (Kokoro). Installed into .venv by: node scripts/voice.mjs setup
+kokoro-onnx==0.7.0

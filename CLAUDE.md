@@ -25,7 +25,8 @@ If a request can't be told as one changed rule on this street, say so and sugges
 
 ## Costs and files
 
-- ElevenLabs takes cost credits. One take per script. Never regenerate a voice-over unless the spoken words changed or the user asks.
+- The narrator is Kokoro: free, on this computer, one fixed American voice (`brand.json`). Never use ElevenLabs, or any paid voice, unless the user asks for it in that request; then make one take per script.
+- The two Same Street videos made on 2 January 2027 and everything older keep their ElevenLabs takes. Do not replace them unless asked.
 - `out/` and `score.mp3` are not committed; both rebuild from what is.
 - The first nine videos use older looks (`src/house/`, `Video.tsx`). Keep them buildable, but never use them as a model.
 

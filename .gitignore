@@ -5,3 +5,4 @@ out/
 .DS_Store
 # Regenerated for free from timing.json by scripts/score.mjs
 videos/*/score.mp3
+.venv/

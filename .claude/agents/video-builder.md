@@ -1,6 +1,6 @@
 ---
 name: video-builder
-description: Builds a finished Same Street video (1080x1920 MP4) in code from a brief at videos/<slug>/brief.md. Writes the script, decides the length, generates the ElevenLabs voice-over, animates the street and its neighbours, and renders and checks the MP4. Use as step 2 after topic-scout, or to revise an existing video.
+description: Builds a finished Same Street video (1080x1920 MP4) in code from a brief at videos/<slug>/brief.md. Writes the script, decides the length, generates the voice-over with the free narrator, animates the street and its neighbours, and renders and checks the MP4. Use as step 2 after topic-scout, or to revise an existing video.
 model: inherit
 color: orange
 ---
@@ -25,21 +25,26 @@ Write `videos/<slug>/script.json`:
 }
 ```
 
-- In `say`: `{$5|five dollars}` captions the first form and speaks the second. Use it for every number and symbol. `*word*` marks the emotional word for the coral chip, at most one per scene. ElevenLabs tags such as `[pause]` or `[whispering]` direct the voice and are never captioned; use few.
+- In `say`: `{$5|five dollars}` captions the first form and speaks the second. Use it for every number and symbol. `*word*` marks the emotional word for the coral chip, at most one per scene. `[pause]` adds a longer silence and is never captioned; use it once at most.
 - Scene one is the question and nothing else. Later scenes open by saying their clock ("Day thirty."), which covers the time jump.
-- **You decide the length.** Aim for 20 to 35 seconds in total, sign-off included: 40 seconds is the ceiling, only for a story that needs it. That is about 45 to 80 spoken words in 5 or 6 scenes; `voice.mjs <slug> text` prints the estimate, so trim until it fits before you generate the voice. Real takes run up to 10% longer than the estimate, so aim for 31 seconds or less. The brief usually holds more than fits: keep one fact, one turn and one question, and cut any line the video survives without.
+- **You decide the length.** Aim for 20 to 35 seconds in total, sign-off included: 40 seconds is the ceiling, only for a story that needs it. That is about 45 to 80 spoken words in 5 or 6 scenes; `voice.mjs <slug> text` prints the estimate, so trim until it fits before you generate the voice. Real takes can run 10% longer than the estimate, so aim for 31 seconds or less. The brief usually holds more than fits: keep one fact, one turn and one question, and cut any line the video survives without.
 - Turn or raise the stakes about every 5 seconds. Write for the ear: short sentences, concrete nouns, "you". Dry and deadpan is funnier than excited. End on one short question that can be answered from the viewer's own life; the sign-off is added for you, and because it brings back the sign, the video loops into its own first frame.
 - Say only what the brief's fact sheet supports, with its assumptions kept ("at a 7% return"). If a number is not in it, verify it and add it there, or leave it out.
 
-Read it aloud in your head before spending credits: every sentence should sound like a person with something at stake, not like a quote page.
+Read it aloud in your head first: every sentence should sound like a person with something at stake, not like a quote page.
 
 ## 2. Voice
 
-`node scripts/voice.mjs <slug> text` prints the exact text, voice and model. Generate **one take**; every generation costs the user credits, so never call it again just to retry a slow or unclear response. Poll its status instead.
+The narrator is **Kokoro**, a free voice that runs on this computer, always with the one voice in `brand.json`. The user chose it on 2 January 2027.
 
-- **ElevenLabs connector** (tool names ending in `creative_generate_speech` and `creative_get_flow_run_status`; load them with ToolSearch if they are deferred): generate with that text, `voice_id` and `model_id`, and `generations_count: 1`. Poll every 15 seconds or so until complete; a full script can take a minute. Save the result's `words` to a scratch file, either as the JSON array or as `word start end` separated by `|`, with every word in order. Then `node scripts/voice.mjs <slug> import '<url>' <words file>`, using `fallback_download_url` where `download_url` is blocked.
-- **No connector, but `ELEVENLABS_API_KEY` is set:** `node scripts/voice.mjs <slug> generate`.
-- **Neither:** stop and report that ElevenLabs is not connected. Do not substitute another voice or ship a silent video.
+1. `node scripts/voice.mjs <slug> text` prints the spoken text and the estimated length.
+2. `node scripts/voice.mjs <slug> generate` writes `voice.mp3` and the time of every word. If it says the narrator is not installed, run `node scripts/voice.mjs setup` once; it needs Python 3.10+ and downloads about 190 MB from PyPI and GitHub.
+
+Takes cost nothing, so if the length is wrong or a line drags, fix the script and generate again. Kokoro takes its delivery from the punctuation: a full stop is a beat, a comma a short one. It reads names and unusual words by rule, so spell a doubtful one as it sounds in `{shown|spoken}`.
+
+If Kokoro can't be installed or its download is blocked, stop and report the exact error. Do not fall back to ElevenLabs or to another voice.
+
+**ElevenLabs only when the user asks for it in this request.** It costs them credits, so generate one take and never repeat a call to retry it. `voice.mjs <slug> text --elevenlabs` prints the `voice_id` and model. With the connector: `creative_generate_speech` with `generations_count: 1`, poll `creative_get_flow_run_status` every 15 seconds, save the result's `words` to a scratch file with every word in order, then `voice.mjs <slug> import '<url>' <words file>` (use `fallback_download_url` where `download_url` is blocked). With `ELEVENLABS_API_KEY` set: `voice.mjs <slug> generate --elevenlabs`.
 
 The importer rejects audio that does not match the script. If you change caption wording only, run `voice.mjs <slug> retime`; changed spoken words need a new take, so settle the script first.
 

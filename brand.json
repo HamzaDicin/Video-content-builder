@@ -3,6 +3,11 @@
   "handle": "",
   "signoff": "Follow for the next one",
   "voice": {
+    "id": "am_michael",
+    "name": "Michael - American male, free and offline",
+    "speed": 1
+  },
+  "elevenlabs": {
     "id": "kqVT88a5QfII1HNAEPTJ",
     "name": "Declan Sage - deep, measured American male",
     "model": "eleven_v4"
