@@ -1,0 +1,13 @@
+{
+  "slug": "lies-left-a-mark",
+  "title": "What If Every Lie Left a Mark?",
+  "substyle": "street",
+  "scenes": [
+    { "id": "hook", "say": "What if every lie left a *mark*?" },
+    { "id": "morning", "say": "{8|Eight} a.m. \"I'm fine.\" Spot. \"Five minutes away!\" *Spot*." },
+    { "id": "clean", "say": "By midnight, most of the street is still clean. In one survey, six in ten Americans said they hadn't lied at *all* that day." },
+    { "id": "few", "say": "About one person in {20|twenty} told *half* the lies. And now everyone can see him." },
+    { "id": "bread", "say": "Day {30|thirty}. The boy bakes his first bread. [pause] \"Best I ever tasted,\" says the baker. He never washes that one *off*." },
+    { "id": "payoff", "say": "Which of your marks would you *keep*?" }
+  ]
+}

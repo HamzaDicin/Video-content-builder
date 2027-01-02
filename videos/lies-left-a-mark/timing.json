@@ -1,0 +1,797 @@
+{
+  "fps": 30,
+  "audioSeconds": 36.440816,
+  "matched": 1,
+  "durationInFrames": 1160,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 89,
+      "words": [
+        {
+          "text": "What",
+          "spoken": [
+            "what"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 4
+        },
+        {
+          "text": "if",
+          "spoken": [
+            "if"
+          ],
+          "em": false,
+          "start": 5,
+          "end": 10
+        },
+        {
+          "text": "every",
+          "spoken": [
+            "every"
+          ],
+          "em": false,
+          "start": 12,
+          "end": 24
+        },
+        {
+          "text": "lie",
+          "spoken": [
+            "lie"
+          ],
+          "em": false,
+          "start": 26,
+          "end": 39
+        },
+        {
+          "text": "left",
+          "spoken": [
+            "left"
+          ],
+          "em": false,
+          "start": 43,
+          "end": 51
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 53,
+          "end": 54
+        },
+        {
+          "text": "mark?",
+          "spoken": [
+            "mark"
+          ],
+          "em": true,
+          "start": 55,
+          "end": 72
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "start": 89,
+      "end": 258,
+      "words": [
+        {
+          "text": "8",
+          "spoken": [
+            "eight"
+          ],
+          "em": false,
+          "start": 94,
+          "end": 98
+        },
+        {
+          "text": "a.m.",
+          "spoken": [
+            "am"
+          ],
+          "em": false,
+          "start": 101,
+          "end": 110
+        },
+        {
+          "text": "\"I'm",
+          "spoken": [
+            "im"
+          ],
+          "em": false,
+          "start": 127,
+          "end": 132
+        },
+        {
+          "text": "fine.\"",
+          "spoken": [
+            "fine"
+          ],
+          "em": false,
+          "start": 134,
+          "end": 144
+        },
+        {
+          "text": "Spot.",
+          "spoken": [
+            "spot"
+          ],
+          "em": false,
+          "start": 159,
+          "end": 175
+        },
+        {
+          "text": "\"Five",
+          "spoken": [
+            "five"
+          ],
+          "em": false,
+          "start": 187,
+          "end": 194
+        },
+        {
+          "text": "minutes",
+          "spoken": [
+            "minutes"
+          ],
+          "em": false,
+          "start": 197,
+          "end": 204
+        },
+        {
+          "text": "away!\"",
+          "spoken": [
+            "away"
+          ],
+          "em": false,
+          "start": 210,
+          "end": 218
+        },
+        {
+          "text": "Spot.",
+          "spoken": [
+            "spot"
+          ],
+          "em": true,
+          "start": 230,
+          "end": 253
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "start": 258,
+      "end": 528,
+      "words": [
+        {
+          "text": "By",
+          "spoken": [
+            "by"
+          ],
+          "em": false,
+          "start": 262,
+          "end": 264
+        },
+        {
+          "text": "midnight,",
+          "spoken": [
+            "midnight"
+          ],
+          "em": false,
+          "start": 266,
+          "end": 290
+        },
+        {
+          "text": "most",
+          "spoken": [
+            "most"
+          ],
+          "em": false,
+          "start": 293,
+          "end": 300
+        },
+        {
+          "text": "of",
+          "spoken": [
+            "of"
+          ],
+          "em": false,
+          "start": 301,
+          "end": 302
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 304,
+          "end": 305
+        },
+        {
+          "text": "street",
+          "spoken": [
+            "street"
+          ],
+          "em": false,
+          "start": 307,
+          "end": 317
+        },
+        {
+          "text": "is",
+          "spoken": [
+            "is"
+          ],
+          "em": false,
+          "start": 319,
+          "end": 322
+        },
+        {
+          "text": "still",
+          "spoken": [
+            "still"
+          ],
+          "em": false,
+          "start": 325,
+          "end": 329
+        },
+        {
+          "text": "clean.",
+          "spoken": [
+            "clean"
+          ],
+          "em": false,
+          "start": 334,
+          "end": 342
+        },
+        {
+          "text": "In",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 368,
+          "end": 376
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 379,
+          "end": 382
+        },
+        {
+          "text": "survey,",
+          "spoken": [
+            "survey"
+          ],
+          "em": false,
+          "start": 396,
+          "end": 398
+        },
+        {
+          "text": "six",
+          "spoken": [
+            "six"
+          ],
+          "em": false,
+          "start": 404,
+          "end": 418
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 422,
+          "end": 426
+        },
+        {
+          "text": "ten",
+          "spoken": [
+            "ten"
+          ],
+          "em": false,
+          "start": 430,
+          "end": 439
+        },
+        {
+          "text": "Americans",
+          "spoken": [
+            "americans"
+          ],
+          "em": false,
+          "start": 449,
+          "end": 452
+        },
+        {
+          "text": "said",
+          "spoken": [
+            "said"
+          ],
+          "em": false,
+          "start": 456,
+          "end": 460
+        },
+        {
+          "text": "they",
+          "spoken": [
+            "they"
+          ],
+          "em": false,
+          "start": 463,
+          "end": 466
+        },
+        {
+          "text": "hadn't",
+          "spoken": [
+            "hadnt"
+          ],
+          "em": false,
+          "start": 470,
+          "end": 475
+        },
+        {
+          "text": "lied",
+          "spoken": [
+            "lied"
+          ],
+          "em": false,
+          "start": 480,
+          "end": 486
+        },
+        {
+          "text": "at",
+          "spoken": [
+            "at"
+          ],
+          "em": false,
+          "start": 490,
+          "end": 492
+        },
+        {
+          "text": "all",
+          "spoken": [
+            "all"
+          ],
+          "em": true,
+          "start": 499,
+          "end": 503
+        },
+        {
+          "text": "that",
+          "spoken": [
+            "that"
+          ],
+          "em": false,
+          "start": 506,
+          "end": 511
+        },
+        {
+          "text": "day.",
+          "spoken": [
+            "day"
+          ],
+          "em": false,
+          "start": 516,
+          "end": 518
+        }
+      ]
+    },
+    {
+      "id": "few",
+      "start": 528,
+      "end": 727,
+      "words": [
+        {
+          "text": "About",
+          "spoken": [
+            "about"
+          ],
+          "em": false,
+          "start": 533,
+          "end": 545
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 550,
+          "end": 552
+        },
+        {
+          "text": "person",
+          "spoken": [
+            "person"
+          ],
+          "em": false,
+          "start": 562,
+          "end": 564
+        },
+        {
+          "text": "in",
+          "spoken": [
+            "in"
+          ],
+          "em": false,
+          "start": 566,
+          "end": 569
+        },
+        {
+          "text": "20",
+          "spoken": [
+            "twenty"
+          ],
+          "em": false,
+          "start": 581,
+          "end": 583
+        },
+        {
+          "text": "told",
+          "spoken": [
+            "told"
+          ],
+          "em": false,
+          "start": 586,
+          "end": 595
+        },
+        {
+          "text": "half",
+          "spoken": [
+            "half"
+          ],
+          "em": true,
+          "start": 602,
+          "end": 605
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 606,
+          "end": 607
+        },
+        {
+          "text": "lies.",
+          "spoken": [
+            "lies"
+          ],
+          "em": false,
+          "start": 622,
+          "end": 623
+        },
+        {
+          "text": "And",
+          "spoken": [
+            "and"
+          ],
+          "em": false,
+          "start": 641,
+          "end": 648
+        },
+        {
+          "text": "now",
+          "spoken": [
+            "now"
+          ],
+          "em": false,
+          "start": 658,
+          "end": 670
+        },
+        {
+          "text": "everyone",
+          "spoken": [
+            "everyone"
+          ],
+          "em": false,
+          "start": 684,
+          "end": 686
+        },
+        {
+          "text": "can",
+          "spoken": [
+            "can"
+          ],
+          "em": false,
+          "start": 691,
+          "end": 694
+        },
+        {
+          "text": "see",
+          "spoken": [
+            "see"
+          ],
+          "em": false,
+          "start": 696,
+          "end": 698
+        },
+        {
+          "text": "him.",
+          "spoken": [
+            "him"
+          ],
+          "em": false,
+          "start": 706,
+          "end": 707
+        }
+      ]
+    },
+    {
+      "id": "bread",
+      "start": 727,
+      "end": 1030,
+      "words": [
+        {
+          "text": "Day",
+          "spoken": [
+            "day"
+          ],
+          "em": false,
+          "start": 732,
+          "end": 744
+        },
+        {
+          "text": "30.",
+          "spoken": [
+            "thirty"
+          ],
+          "em": false,
+          "start": 746,
+          "end": 755
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 774,
+          "end": 782
+        },
+        {
+          "text": "boy",
+          "spoken": [
+            "boy"
+          ],
+          "em": false,
+          "start": 787,
+          "end": 792
+        },
+        {
+          "text": "bakes",
+          "spoken": [
+            "bakes"
+          ],
+          "em": false,
+          "start": 796,
+          "end": 802
+        },
+        {
+          "text": "his",
+          "spoken": [
+            "his"
+          ],
+          "em": false,
+          "start": 806,
+          "end": 809
+        },
+        {
+          "text": "first",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 818,
+          "end": 821
+        },
+        {
+          "text": "bread.",
+          "spoken": [
+            "bread"
+          ],
+          "em": false,
+          "start": 833,
+          "end": 834
+        },
+        {
+          "text": "\"Best",
+          "spoken": [
+            "best"
+          ],
+          "em": false,
+          "start": 865,
+          "end": 876
+        },
+        {
+          "text": "I",
+          "spoken": [
+            "i"
+          ],
+          "em": false,
+          "start": 878,
+          "end": 886
+        },
+        {
+          "text": "ever",
+          "spoken": [
+            "ever"
+          ],
+          "em": false,
+          "start": 890,
+          "end": 895
+        },
+        {
+          "text": "tasted,\"",
+          "spoken": [
+            "tasted"
+          ],
+          "em": false,
+          "start": 904,
+          "end": 912
+        },
+        {
+          "text": "says",
+          "spoken": [
+            "says"
+          ],
+          "em": false,
+          "start": 921,
+          "end": 930
+        },
+        {
+          "text": "the",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 931,
+          "end": 934
+        },
+        {
+          "text": "baker.",
+          "spoken": [
+            "baker"
+          ],
+          "em": false,
+          "start": 940,
+          "end": 945
+        },
+        {
+          "text": "He",
+          "spoken": [
+            "he"
+          ],
+          "em": false,
+          "start": 963,
+          "end": 970
+        },
+        {
+          "text": "never",
+          "spoken": [
+            "never"
+          ],
+          "em": false,
+          "start": 977,
+          "end": 979
+        },
+        {
+          "text": "washes",
+          "spoken": [
+            "washes"
+          ],
+          "em": false,
+          "start": 984,
+          "end": 991
+        },
+        {
+          "text": "that",
+          "spoken": [
+            "that"
+          ],
+          "em": false,
+          "start": 996,
+          "end": 998
+        },
+        {
+          "text": "one",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 1001,
+          "end": 1003
+        },
+        {
+          "text": "off.",
+          "spoken": [
+            "off"
+          ],
+          "em": true,
+          "start": 1013,
+          "end": 1014
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 1030,
+      "end": 1160,
+      "words": [
+        {
+          "text": "Which",
+          "spoken": [
+            "which"
+          ],
+          "em": false,
+          "start": 1035,
+          "end": 1042
+        },
+        {
+          "text": "of",
+          "spoken": [
+            "of"
+          ],
+          "em": false,
+          "start": 1044,
+          "end": 1046
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 1054,
+          "end": 1056
+        },
+        {
+          "text": "marks",
+          "spoken": [
+            "marks"
+          ],
+          "em": false,
+          "start": 1066,
+          "end": 1068
+        },
+        {
+          "text": "would",
+          "spoken": [
+            "would"
+          ],
+          "em": false,
+          "start": 1070,
+          "end": 1073
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 1075,
+          "end": 1078
+        },
+        {
+          "text": "keep?",
+          "spoken": [
+            "keep"
+          ],
+          "em": true,
+          "start": 1087,
+          "end": 1094
+        }
+      ]
+    }
+  ]
+}

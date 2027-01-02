@@ -88,5 +88,29 @@
     "status": "rendered",
     "substyle": "midnight",
     "seconds": 34
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "nobody-needed-sleep",
+    "format": "same-street",
+    "subject": "sleep and work",
+    "topic": "If nobody needed sleep, the street gets a third of its life back, the boss takes it, and one neighbour goes to bed anyway because she misses dreaming",
+    "hook": "What if nobody needed sleep?",
+    "example": "People spend about a third of their time asleep and about two hours a night dreaming (NINDS)",
+    "ending": "One house goes dark by choice; would you trade your dreams for more time?",
+    "status": "rendered",
+    "seconds": 33
+  },
+  {
+    "date": "2027-01-02",
+    "slug": "lies-left-a-mark",
+    "format": "same-street",
+    "subject": "honesty",
+    "topic": "If every lie left a mark, most of the street would stay clean, a few people would be covered, and one kind lie would be worth keeping",
+    "hook": "What if every lie left a mark?",
+    "example": "Serota, Levine and Boster 2010: 59.9% of 998 US adults reported no lies in 24 hours; 5.3% told half of them",
+    "ending": "The baker keeps the mark from a kind lie; which of yours would you keep?",
+    "status": "rendered",
+    "seconds": 39
   }
 ]

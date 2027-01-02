@@ -2,6 +2,8 @@
 //   node scripts/score.mjs <slug>
 import { rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { streetScore } from './lib/street-score.mjs';
 import { ffmpeg, loudness, main, readJson, videoDir } from './lib/util.mjs';
 
 const SR = 44100;
@@ -18,17 +20,34 @@ const MOODS = {
 let seed = 7;
 const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647) * 2 - 1;
 
+/** Same Street: the scenes say which sound lands on which word. */
+const street = async (dir, timing, L, R, total) => {
+  const { default: scenes, sounds = [], hush = [] } = await import(pathToFileURL(path.join(dir, 'scenes.mjs')));
+  const { context } = await import('../src/street/engine.mjs');
+  const of = (id) => timing.scenes.find((s) => s.id === id) ?? (() => { throw new Error(`No scene "${id}"`); })();
+  const sec = (f) => f / timing.fps;
+  streetScore(L, R, {
+    total,
+    events: sounds.map(({ scene, at, nth = 1, kind }) => { const s = of(scene); return { kind, t: sec(s.start + (typeof at === 'number' ? at : context(s, s.start, timing).at(at, nth))) }; }),
+    nights: timing.scenes.map((s) => { const mid = Math.round((s.start + s.end) / 2); return { t: sec(s.start), night: scenes[s.id](context(s, mid, timing)).night ?? 0 }; }),
+    quiet: hush.map((id) => [sec(of(id).start), sec(of(id).end)]),
+    cuts: timing.scenes.slice(1).map((s) => sec(s.start)),
+  });
+};
+
 main(async () => {
   const dir = videoDir(process.argv[2]);
   const { substyle } = readJson(path.join(dir, 'script.json'));
   const timing = readJson(path.join(dir, 'timing.json'));
-  const mood = MOODS[substyle];
-  if (!mood) throw new Error(`No mood for substyle "${substyle}". Known: ${Object.keys(MOODS).join(', ')}`);
+  const isStreet = substyle === 'street', mood = isStreet ? { root: 32.7 } : MOODS[substyle];
+  if (!mood) throw new Error(`No mood for substyle "${substyle}". Known: street, ${Object.keys(MOODS).join(', ')}`);
   const total = timing.durationInFrames / timing.fps;
   const N = Math.ceil(total * SR);
   const L = new Float32Array(N), R = new Float32Array(N);
   const hz = (semi) => mood.root * 2 ** (semi / 12);
 
+  if (isStreet) await street(dir, timing, L, R, total);
+  else {
   // Pad: soft harmonics, slightly detuned left against right, crossfaded chord to chord.
   for (let b = 0; b * mood.bar < total; b++) {
     const from = Math.floor(b * mood.bar * SR), len = Math.floor((mood.bar + 1.6) * SR);
@@ -72,6 +91,7 @@ main(async () => {
       L[at + i] += x; R[at + i] += x;
     }
   }
+  }
   // Room: four feedback combs per side.
   for (const [buf, delays] of [[L, [1557, 1949, 2477, 3001]], [R, [1613, 2011, 2539, 3067]]]) {
     const dry = Float32Array.from(buf);
@@ -79,7 +99,7 @@ main(async () => {
       const line = new Float32Array(d);
       for (let i = 0, p = 0, lp = 0; i < N; i++, p = (p + 1) % d) {
         lp += (line[p] - lp) * 0.35;
-        buf[i] += lp * 0.14;
+        buf[i] += lp * (isStreet ? 0.05 : 0.14);
         line[p] = dry[i] + lp * 0.78;
       }
     }
@@ -99,11 +119,11 @@ main(async () => {
   try {
     writeFileSync(raw, pcm);
     ffmpeg(['-f', 's16le', '-ar', String(SR), '-ac', '2', '-i', raw, wav]);
-    const gain = Number(loudness(path.join(dir, 'voice.mp3')).input_i) - BELOW_VOICE_LU - Number(loudness(wav).input_i);
+    const gain = Number(loudness(path.join(dir, 'voice.mp3')).input_i) - (isStreet ? 13 : BELOW_VOICE_LU) - Number(loudness(wav).input_i);
     ffmpeg(['-i', wav, '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.5`, '-b:a', '160k', out]);
   } finally {
     rmSync(raw, { force: true });
     rmSync(wav, { force: true });
   }
-  console.log(`score.mp3 ${total.toFixed(1)}s, "${substyle}", ${BELOW_VOICE_LU} LU under the voice`);
+  console.log(`score.mp3 ${total.toFixed(1)}s, "${substyle}", ${isStreet ? 13 : BELOW_VOICE_LU} LU under the voice`);
 });

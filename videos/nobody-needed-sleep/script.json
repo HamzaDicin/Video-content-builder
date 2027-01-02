@@ -1,0 +1,13 @@
+{
+  "slug": "nobody-needed-sleep",
+  "title": "What If Nobody Needed Sleep?",
+  "substyle": "street",
+  "scenes": [
+    { "id": "hook", "say": "What if nobody needed *sleep*?" },
+    { "id": "night", "say": "{3|Three} a.m. Kids are flying kites. The baker never closes." },
+    { "id": "beds", "say": "Day {30|thirty}. The beds go first. You just got back a third of your *life*." },
+    { "id": "work", "say": "Day {100|one hundred}. Then your boss finds out. Nobody says \"see you *tomorrow*\" anymore." },
+    { "id": "dark", "say": "Year {1|one}. [pause] One house goes dark. She isn't tired. She misses *dreaming*." },
+    { "id": "payoff", "say": "So, would you trade your dreams for more *time*?" }
+  ]
+}

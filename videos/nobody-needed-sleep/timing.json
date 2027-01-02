@@ -1,0 +1,627 @@
+{
+  "fps": 30,
+  "audioSeconds": 30.589388,
+  "matched": 1,
+  "durationInFrames": 985,
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 74,
+      "words": [
+        {
+          "text": "What",
+          "spoken": [
+            "what"
+          ],
+          "em": false,
+          "start": 0,
+          "end": 5
+        },
+        {
+          "text": "if",
+          "spoken": [
+            "if"
+          ],
+          "em": false,
+          "start": 7,
+          "end": 10
+        },
+        {
+          "text": "nobody",
+          "spoken": [
+            "nobody"
+          ],
+          "em": false,
+          "start": 14,
+          "end": 26
+        },
+        {
+          "text": "needed",
+          "spoken": [
+            "needed"
+          ],
+          "em": false,
+          "start": 31,
+          "end": 41
+        },
+        {
+          "text": "sleep?",
+          "spoken": [
+            "sleep"
+          ],
+          "em": true,
+          "start": 43,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "start": 74,
+      "end": 224,
+      "words": [
+        {
+          "text": "3",
+          "spoken": [
+            "three"
+          ],
+          "em": false,
+          "start": 79,
+          "end": 84
+        },
+        {
+          "text": "a.m.",
+          "spoken": [
+            "am"
+          ],
+          "em": false,
+          "start": 86,
+          "end": 96
+        },
+        {
+          "text": "Kids",
+          "spoken": [
+            "kids"
+          ],
+          "em": false,
+          "start": 101,
+          "end": 110
+        },
+        {
+          "text": "are",
+          "spoken": [
+            "are"
+          ],
+          "em": false,
+          "start": 113,
+          "end": 115
+        },
+        {
+          "text": "flying",
+          "spoken": [
+            "flying"
+          ],
+          "em": false,
+          "start": 118,
+          "end": 127
+        },
+        {
+          "text": "kites.",
+          "spoken": [
+            "kites"
+          ],
+          "em": false,
+          "start": 130,
+          "end": 146
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 161,
+          "end": 163
+        },
+        {
+          "text": "baker",
+          "spoken": [
+            "baker"
+          ],
+          "em": false,
+          "start": 166,
+          "end": 178
+        },
+        {
+          "text": "never",
+          "spoken": [
+            "never"
+          ],
+          "em": false,
+          "start": 182,
+          "end": 190
+        },
+        {
+          "text": "closes.",
+          "spoken": [
+            "closes"
+          ],
+          "em": false,
+          "start": 192,
+          "end": 211
+        }
+      ]
+    },
+    {
+      "id": "beds",
+      "start": 224,
+      "end": 403,
+      "words": [
+        {
+          "text": "Day",
+          "spoken": [
+            "day"
+          ],
+          "em": false,
+          "start": 229,
+          "end": 235
+        },
+        {
+          "text": "30.",
+          "spoken": [
+            "thirty"
+          ],
+          "em": false,
+          "start": 240,
+          "end": 260
+        },
+        {
+          "text": "The",
+          "spoken": [
+            "the"
+          ],
+          "em": false,
+          "start": 269,
+          "end": 270
+        },
+        {
+          "text": "beds",
+          "spoken": [
+            "beds"
+          ],
+          "em": false,
+          "start": 271,
+          "end": 282
+        },
+        {
+          "text": "go",
+          "spoken": [
+            "go"
+          ],
+          "em": false,
+          "start": 283,
+          "end": 288
+        },
+        {
+          "text": "first.",
+          "spoken": [
+            "first"
+          ],
+          "em": false,
+          "start": 293,
+          "end": 307
+        },
+        {
+          "text": "You",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 324,
+          "end": 326
+        },
+        {
+          "text": "just",
+          "spoken": [
+            "just"
+          ],
+          "em": false,
+          "start": 331,
+          "end": 334
+        },
+        {
+          "text": "got",
+          "spoken": [
+            "got"
+          ],
+          "em": false,
+          "start": 336,
+          "end": 341
+        },
+        {
+          "text": "back",
+          "spoken": [
+            "back"
+          ],
+          "em": false,
+          "start": 343,
+          "end": 348
+        },
+        {
+          "text": "a",
+          "spoken": [
+            "a"
+          ],
+          "em": false,
+          "start": 350,
+          "end": 354
+        },
+        {
+          "text": "third",
+          "spoken": [
+            "third"
+          ],
+          "em": false,
+          "start": 358,
+          "end": 365
+        },
+        {
+          "text": "of",
+          "spoken": [
+            "of"
+          ],
+          "em": false,
+          "start": 366,
+          "end": 367
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 370,
+          "end": 372
+        },
+        {
+          "text": "life.",
+          "spoken": [
+            "life"
+          ],
+          "em": true,
+          "start": 374,
+          "end": 398
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "start": 403,
+      "end": 598,
+      "words": [
+        {
+          "text": "Day",
+          "spoken": [
+            "day"
+          ],
+          "em": false,
+          "start": 408,
+          "end": 413
+        },
+        {
+          "text": "100.",
+          "spoken": [
+            "one",
+            "hundred"
+          ],
+          "em": false,
+          "start": 418,
+          "end": 438
+        },
+        {
+          "text": "Then",
+          "spoken": [
+            "then"
+          ],
+          "em": false,
+          "start": 452,
+          "end": 461
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 463,
+          "end": 466
+        },
+        {
+          "text": "boss",
+          "spoken": [
+            "boss"
+          ],
+          "em": false,
+          "start": 468,
+          "end": 478
+        },
+        {
+          "text": "finds",
+          "spoken": [
+            "finds"
+          ],
+          "em": false,
+          "start": 480,
+          "end": 488
+        },
+        {
+          "text": "out.",
+          "spoken": [
+            "out"
+          ],
+          "em": false,
+          "start": 490,
+          "end": 505
+        },
+        {
+          "text": "Nobody",
+          "spoken": [
+            "nobody"
+          ],
+          "em": false,
+          "start": 514,
+          "end": 526
+        },
+        {
+          "text": "says",
+          "spoken": [
+            "says"
+          ],
+          "em": false,
+          "start": 528,
+          "end": 538
+        },
+        {
+          "text": "\"see",
+          "spoken": [
+            "see"
+          ],
+          "em": false,
+          "start": 545,
+          "end": 550
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 551,
+          "end": 552
+        },
+        {
+          "text": "tomorrow\"",
+          "spoken": [
+            "tomorrow"
+          ],
+          "em": true,
+          "start": 554,
+          "end": 570
+        },
+        {
+          "text": "anymore.",
+          "spoken": [
+            "anymore"
+          ],
+          "em": false,
+          "start": 571,
+          "end": 586
+        }
+      ]
+    },
+    {
+      "id": "dark",
+      "start": 598,
+      "end": 817,
+      "words": [
+        {
+          "text": "Year",
+          "spoken": [
+            "year"
+          ],
+          "em": false,
+          "start": 603,
+          "end": 617
+        },
+        {
+          "text": "1.",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 626,
+          "end": 628
+        },
+        {
+          "text": "One",
+          "spoken": [
+            "one"
+          ],
+          "em": false,
+          "start": 658,
+          "end": 665
+        },
+        {
+          "text": "house",
+          "spoken": [
+            "house"
+          ],
+          "em": false,
+          "start": 677,
+          "end": 679
+        },
+        {
+          "text": "goes",
+          "spoken": [
+            "goes"
+          ],
+          "em": false,
+          "start": 684,
+          "end": 691
+        },
+        {
+          "text": "dark.",
+          "spoken": [
+            "dark"
+          ],
+          "em": false,
+          "start": 703,
+          "end": 705
+        },
+        {
+          "text": "She",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 722,
+          "end": 730
+        },
+        {
+          "text": "isn't",
+          "spoken": [
+            "isnt"
+          ],
+          "em": false,
+          "start": 732,
+          "end": 738
+        },
+        {
+          "text": "tired.",
+          "spoken": [
+            "tired"
+          ],
+          "em": false,
+          "start": 739,
+          "end": 752
+        },
+        {
+          "text": "She",
+          "spoken": [
+            "she"
+          ],
+          "em": false,
+          "start": 767,
+          "end": 775
+        },
+        {
+          "text": "misses",
+          "spoken": [
+            "misses"
+          ],
+          "em": false,
+          "start": 780,
+          "end": 787
+        },
+        {
+          "text": "dreaming.",
+          "spoken": [
+            "dreaming"
+          ],
+          "em": true,
+          "start": 797,
+          "end": 801
+        }
+      ]
+    },
+    {
+      "id": "payoff",
+      "start": 817,
+      "end": 985,
+      "words": [
+        {
+          "text": "So,",
+          "spoken": [
+            "so"
+          ],
+          "em": false,
+          "start": 822,
+          "end": 833
+        },
+        {
+          "text": "would",
+          "spoken": [
+            "would"
+          ],
+          "em": false,
+          "start": 845,
+          "end": 852
+        },
+        {
+          "text": "you",
+          "spoken": [
+            "you"
+          ],
+          "em": false,
+          "start": 854,
+          "end": 859
+        },
+        {
+          "text": "trade",
+          "spoken": [
+            "trade"
+          ],
+          "em": false,
+          "start": 864,
+          "end": 866
+        },
+        {
+          "text": "your",
+          "spoken": [
+            "your"
+          ],
+          "em": false,
+          "start": 869,
+          "end": 871
+        },
+        {
+          "text": "dreams",
+          "spoken": [
+            "dreams"
+          ],
+          "em": false,
+          "start": 881,
+          "end": 888
+        },
+        {
+          "text": "for",
+          "spoken": [
+            "for"
+          ],
+          "em": false,
+          "start": 890,
+          "end": 893
+        },
+        {
+          "text": "more",
+          "spoken": [
+            "more"
+          ],
+          "em": false,
+          "start": 898,
+          "end": 900
+        },
+        {
+          "text": "time?",
+          "spoken": [
+            "time"
+          ],
+          "em": true,
+          "start": 910,
+          "end": 919
+        }
+      ]
+    }
+  ]
+}
